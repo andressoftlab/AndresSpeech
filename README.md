@@ -16,6 +16,13 @@ SHA-256 del instalador:
 96d6d564be4a08275e481200b971800b9f4c64fd994f4458c0a3ef07b27c545d
 ```
 
+## Manual visual de usuario
+
+Guía en español de 13 páginas, con capturas reales de Windows 1.0.1 y pasos numerados para dictar, revisar, copiar, usar atajos y resolver problemas habituales.
+
+- [Leer o descargar el manual en PDF](https://github.com/andressoftlab/AndresSpeech/releases/download/v1.0.1-piloto/AndresSpeech-1.0.1-Manual-Usuario.pdf)
+- [Descargar la versión editable en Word](https://github.com/andressoftlab/AndresSpeech/releases/download/v1.0.1-piloto/AndresSpeech-1.0.1-Manual-Usuario.docx)
+
 ## Documentación para TI
 
 - [Expediente y requisitos](docs/windows-empresa/README.md)
