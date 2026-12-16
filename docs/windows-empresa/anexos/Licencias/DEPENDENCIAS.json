@@ -1,0 +1,8411 @@
+[
+  {
+    "ecosystem": "Rust",
+    "name": "Inflector",
+    "version": "0.11.4",
+    "license": "BSD-2-Clause",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "adler2",
+    "version": "2.0.1",
+    "license": "0BSD OR MIT OR Apache-2.0",
+    "notices": [
+      "Rust/adler2-2.0.1/LICENSE-0BSD",
+      "Rust/adler2-2.0.1/LICENSE-APACHE",
+      "Rust/adler2-2.0.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ahash",
+    "version": "0.7.8",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ahash-0.7.8/LICENSE-APACHE",
+      "Rust/ahash-0.7.8/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ahash",
+    "version": "0.8.12",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ahash-0.8.12/LICENSE-APACHE",
+      "Rust/ahash-0.8.12/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "aho-corasick",
+    "version": "1.1.4",
+    "license": "Unlicense OR MIT",
+    "notices": [
+      "Rust/aho-corasick-1.1.4/COPYING",
+      "Rust/aho-corasick-1.1.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "alloc-no-stdlib",
+    "version": "2.0.4",
+    "license": "BSD-3-Clause",
+    "notices": [
+      "Rust/alloc-no-stdlib-2.0.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "alloc-stdlib",
+    "version": "0.2.2",
+    "license": "BSD-3-Clause",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "allocator-api2",
+    "version": "0.2.21",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/allocator-api2-0.2.21/LICENSE-APACHE",
+      "Rust/allocator-api2-0.2.21/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "anstream",
+    "version": "0.6.21",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/anstream-0.6.21/LICENSE-APACHE",
+      "Rust/anstream-0.6.21/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "anstyle",
+    "version": "1.0.14",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/anstyle-1.0.14/LICENSE-APACHE",
+      "Rust/anstyle-1.0.14/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "anstyle-parse",
+    "version": "0.2.7",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/anstyle-parse-0.2.7/LICENSE-APACHE",
+      "Rust/anstyle-parse-0.2.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "anstyle-query",
+    "version": "1.1.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/anstyle-query-1.1.5/LICENSE-APACHE",
+      "Rust/anstyle-query-1.1.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "anstyle-wincon",
+    "version": "3.0.11",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/anstyle-wincon-3.0.11/LICENSE-APACHE",
+      "Rust/anstyle-wincon-3.0.11/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "anyhow",
+    "version": "1.0.102",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/anyhow-1.0.102/LICENSE-APACHE",
+      "Rust/anyhow-1.0.102/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "arboard",
+    "version": "3.6.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/arboard-3.6.1/LICENSE-APACHE.txt",
+      "Rust/arboard-3.6.1/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "arrayvec",
+    "version": "0.7.6",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/arrayvec-0.7.6/LICENSE-APACHE",
+      "Rust/arrayvec-0.7.6/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "async-compression",
+    "version": "0.4.43",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/async-compression-0.4.43/LICENSE-APACHE",
+      "Rust/async-compression-0.4.43/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "async-trait",
+    "version": "0.1.89",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/async-trait-0.1.89/LICENSE-APACHE",
+      "Rust/async-trait-0.1.89/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "atomic-waker",
+    "version": "1.1.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/atomic-waker-1.1.2/LICENSE-APACHE",
+      "Rust/atomic-waker-1.1.2/LICENSE-MIT",
+      "Rust/atomic-waker-1.1.2/LICENSE-THIRD-PARTY"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "audio-codec-algorithms",
+    "version": "0.8.1",
+    "license": "0BSD OR Apache-2.0",
+    "notices": [
+      "Rust/audio-codec-algorithms-0.8.1/LICENSE-0BSD",
+      "Rust/audio-codec-algorithms-0.8.1/LICENSE-APACHE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "audioadapter",
+    "version": "5.0.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/audioadapter-5.0.0/LICENSE-APACHE",
+      "Rust/audioadapter-5.0.0/LICENSE-MIT",
+      "Rust/audioadapter-5.0.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "audioadapter-buffers",
+    "version": "5.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/audioadapter-buffers-5.2.0/LICENSE-APACHE",
+      "Rust/audioadapter-buffers-5.2.0/LICENSE-MIT",
+      "Rust/audioadapter-buffers-5.2.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "audioadapter-sample",
+    "version": "5.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/audioadapter-sample-5.2.0/LICENSE-APACHE",
+      "Rust/audioadapter-sample-5.2.0/LICENSE-MIT",
+      "Rust/audioadapter-sample-5.2.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "auto-launch",
+    "version": "0.5.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/auto-launch-0.5.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "autocfg",
+    "version": "1.5.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/autocfg-1.5.0/LICENSE-APACHE",
+      "Rust/autocfg-1.5.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "base64",
+    "version": "0.22.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/base64-0.22.1/LICENSE-APACHE",
+      "Rust/base64-0.22.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "base64ct",
+    "version": "1.8.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/base64ct-1.8.3/LICENSE-APACHE",
+      "Rust/base64ct-1.8.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bincode",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/bincode-2.0.1/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bincode_derive",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/bincode_derive-2.0.1/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bit-set",
+    "version": "0.8.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/bit-set-0.8.0/LICENSE-APACHE",
+      "Rust/bit-set-0.8.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bit-vec",
+    "version": "0.8.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/bit-vec-0.8.0/LICENSE-APACHE",
+      "Rust/bit-vec-0.8.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bitflags",
+    "version": "1.3.2",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/bitflags-1.3.2/LICENSE-APACHE",
+      "Rust/bitflags-1.3.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bitflags",
+    "version": "2.11.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/bitflags-2.11.0/LICENSE-APACHE",
+      "Rust/bitflags-2.11.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bitvec",
+    "version": "1.0.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/bitvec-1.0.1/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "block-buffer",
+    "version": "0.10.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/block-buffer-0.10.4/LICENSE-APACHE",
+      "Rust/block-buffer-0.10.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "borsh",
+    "version": "1.6.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/borsh-1.6.0/LICENSE-APACHE",
+      "Rust/borsh-1.6.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "borsh-derive",
+    "version": "1.6.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/borsh-derive-1.6.0/LICENSE-APACHE",
+      "Rust/borsh-derive-1.6.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "brotli",
+    "version": "8.0.2",
+    "license": "BSD-3-Clause AND MIT",
+    "notices": [
+      "Rust/brotli-8.0.2/LICENSE.MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "brotli-decompressor",
+    "version": "5.0.0",
+    "license": "BSD-3-Clause/MIT",
+    "notices": [
+      "Rust/brotli-decompressor-5.0.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bumpalo",
+    "version": "3.20.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/bumpalo-3.20.2/LICENSE-APACHE",
+      "Rust/bumpalo-3.20.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "byte-unit",
+    "version": "5.2.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/byte-unit-5.2.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bytecheck",
+    "version": "0.6.12",
+    "license": "MIT",
+    "notices": [
+      "Rust/bytecheck-0.6.12/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bytecheck_derive",
+    "version": "0.6.12",
+    "license": "MIT",
+    "notices": [
+      "Rust/bytecheck_derive-0.6.12/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bytemuck",
+    "version": "1.25.0",
+    "license": "Zlib OR Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/bytemuck-1.25.0/LICENSE-APACHE",
+      "Rust/bytemuck-1.25.0/LICENSE-MIT",
+      "Rust/bytemuck-1.25.0/LICENSE-ZLIB"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "byteorder",
+    "version": "1.5.0",
+    "license": "Unlicense OR MIT",
+    "notices": [
+      "Rust/byteorder-1.5.0/COPYING",
+      "Rust/byteorder-1.5.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "byteorder-lite",
+    "version": "0.1.0",
+    "license": "Unlicense OR MIT",
+    "notices": [
+      "Rust/byteorder-lite-0.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "bytes",
+    "version": "1.11.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/bytes-1.11.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "camino",
+    "version": "1.2.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/camino-1.2.2/LICENSE-APACHE",
+      "Rust/camino-1.2.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cargo-platform",
+    "version": "0.1.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cargo-platform-0.1.9/LICENSE-APACHE",
+      "Rust/cargo-platform-0.1.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cargo_metadata",
+    "version": "0.19.2",
+    "license": "MIT",
+    "notices": [
+      "Rust/cargo_metadata-0.19.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cargo_toml",
+    "version": "0.22.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/cargo_toml-0.22.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cast",
+    "version": "0.3.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cast-0.3.0/LICENSE-APACHE",
+      "Rust/cast-0.3.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cbindgen",
+    "version": "0.29.2",
+    "license": "MPL-2.0",
+    "notices": [
+      "Rust/cbindgen-0.29.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cc",
+    "version": "1.2.56",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cc-1.2.56/LICENSE-APACHE",
+      "Rust/cc-1.2.56/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cfb",
+    "version": "0.7.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/cfb-0.7.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cfg-if",
+    "version": "1.0.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cfg-if-1.0.4/LICENSE-APACHE",
+      "Rust/cfg-if-1.0.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cfg_aliases",
+    "version": "0.2.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/cfg_aliases-0.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "chrono",
+    "version": "0.4.43",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/chrono-0.4.43/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "clap",
+    "version": "4.5.60",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/clap-4.5.60/LICENSE-APACHE",
+      "Rust/clap-4.5.60/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "clap_builder",
+    "version": "4.5.60",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/clap_builder-4.5.60/LICENSE-APACHE",
+      "Rust/clap_builder-4.5.60/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "clap_derive",
+    "version": "4.5.55",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/clap_derive-4.5.55/LICENSE-APACHE",
+      "Rust/clap_derive-4.5.55/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "clap_lex",
+    "version": "1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/clap_lex-1.1.0/LICENSE-APACHE",
+      "Rust/clap_lex-1.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "clipboard-win",
+    "version": "5.4.1",
+    "license": "BSL-1.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cmake",
+    "version": "0.1.57",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cmake-0.1.57/LICENSE-APACHE",
+      "Rust/cmake-0.1.57/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "colorchoice",
+    "version": "1.0.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/colorchoice-1.0.5/LICENSE-APACHE",
+      "Rust/colorchoice-1.0.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "compression-codecs",
+    "version": "0.4.38",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/compression-codecs-0.4.38/LICENSE-APACHE",
+      "Rust/compression-codecs-0.4.38/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "compression-core",
+    "version": "0.4.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/compression-core-0.4.32/LICENSE-APACHE",
+      "Rust/compression-core-0.4.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "console",
+    "version": "0.16.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/console-0.16.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "convert_case",
+    "version": "0.4.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cookie",
+    "version": "0.18.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cookie-0.18.1/LICENSE-APACHE",
+      "Rust/cookie-0.18.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cookie_store",
+    "version": "0.22.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cookie_store-0.22.1/LICENSE-APACHE",
+      "Rust/cookie_store-0.22.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cpal",
+    "version": "0.18.2",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/cpal-0.18.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cpufeatures",
+    "version": "0.2.17",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/cpufeatures-0.2.17/LICENSE-APACHE",
+      "Rust/cpufeatures-0.2.17/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "crc32fast",
+    "version": "1.5.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/crc32fast-1.5.0/LICENSE-APACHE",
+      "Rust/crc32fast-1.5.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "crossbeam-channel",
+    "version": "0.5.15",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/crossbeam-channel-0.5.15/LICENSE-APACHE",
+      "Rust/crossbeam-channel-0.5.15/LICENSE-MIT",
+      "Rust/crossbeam-channel-0.5.15/LICENSE-THIRD-PARTY"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "crossbeam-utils",
+    "version": "0.8.21",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/crossbeam-utils-0.8.21/LICENSE-APACHE",
+      "Rust/crossbeam-utils-0.8.21/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "crypto-common",
+    "version": "0.1.7",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/crypto-common-0.1.7/LICENSE-APACHE",
+      "Rust/crypto-common-0.1.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cssparser",
+    "version": "0.29.6",
+    "license": "MPL-2.0",
+    "notices": [
+      "Rust/cssparser-0.29.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cssparser",
+    "version": "0.36.0",
+    "license": "MPL-2.0",
+    "notices": [
+      "Rust/cssparser-0.36.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "cssparser-macros",
+    "version": "0.6.1",
+    "license": "MPL-2.0",
+    "notices": [
+      "Rust/cssparser-macros-0.6.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ctor",
+    "version": "0.8.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/ctor-0.8.0/LICENSE-APACHE",
+      "Rust/ctor-0.8.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ctor-proc-macro",
+    "version": "0.0.7",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/ctor-proc-macro-0.0.7/LICENSE-APACHE",
+      "Rust/ctor-proc-macro-0.0.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "darling",
+    "version": "0.21.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/darling-0.21.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "darling_core",
+    "version": "0.21.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/darling_core-0.21.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "darling_macro",
+    "version": "0.21.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/darling_macro-0.21.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dasp_sample",
+    "version": "0.11.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "der",
+    "version": "0.7.10",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/der-0.7.10/LICENSE-APACHE",
+      "Rust/der-0.7.10/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "deranged",
+    "version": "0.5.7",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/deranged-0.5.7/LICENSE-Apache",
+      "Rust/deranged-0.5.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "derive_more",
+    "version": "0.99.20",
+    "license": "MIT",
+    "notices": [
+      "Rust/derive_more-0.99.20/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "derive_more",
+    "version": "2.1.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/derive_more-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "derive_more-impl",
+    "version": "2.1.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/derive_more-impl-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "digest",
+    "version": "0.10.7",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/digest-0.10.7/LICENSE-APACHE",
+      "Rust/digest-0.10.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dirs",
+    "version": "6.0.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/dirs-6.0.0/LICENSE-APACHE",
+      "Rust/dirs-6.0.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dirs-sys",
+    "version": "0.5.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/dirs-sys-0.5.0/LICENSE-APACHE",
+      "Rust/dirs-sys-0.5.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "displaydoc",
+    "version": "0.2.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/displaydoc-0.2.5/LICENSE-APACHE",
+      "Rust/displaydoc-0.2.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "document-features",
+    "version": "0.2.12",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/document-features-0.2.12/LICENSE-APACHE",
+      "Rust/document-features-0.2.12/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dom_query",
+    "version": "0.27.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/dom_query-0.27.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dpi",
+    "version": "0.1.2",
+    "license": "Apache-2.0 AND MIT",
+    "notices": [
+      "Rust/dpi-0.1.2/LICENSE",
+      "Rust/dpi-0.1.2/LICENSE-LIBM-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dtoa",
+    "version": "1.0.11",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/dtoa-1.0.11/LICENSE-APACHE",
+      "Rust/dtoa-1.0.11/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dtoa-short",
+    "version": "0.3.5",
+    "license": "MPL-2.0",
+    "notices": [
+      "Rust/dtoa-short-0.3.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dtor",
+    "version": "0.3.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/dtor-0.3.0/LICENSE-APACHE",
+      "Rust/dtor-0.3.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dtor-proc-macro",
+    "version": "0.0.6",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/dtor-proc-macro-0.0.6/LICENSE-APACHE",
+      "Rust/dtor-proc-macro-0.0.6/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dunce",
+    "version": "1.0.5",
+    "license": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+    "notices": [
+      "Rust/dunce-1.0.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "dyn-clone",
+    "version": "1.0.20",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/dyn-clone-1.0.20/LICENSE-APACHE",
+      "Rust/dyn-clone-1.0.20/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "earshot",
+    "version": "1.2.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "embed-resource",
+    "version": "3.0.6",
+    "license": "MIT",
+    "notices": [
+      "Rust/embed-resource-3.0.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "encode_unicode",
+    "version": "1.0.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/encode_unicode-1.0.0/LICENSE-APACHE",
+      "Rust/encode_unicode-1.0.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "encoding_rs",
+    "version": "0.8.35",
+    "license": "(Apache-2.0 OR MIT) AND BSD-3-Clause",
+    "notices": [
+      "Rust/encoding_rs-0.8.35/COPYRIGHT",
+      "Rust/encoding_rs-0.8.35/LICENSE-APACHE",
+      "Rust/encoding_rs-0.8.35/LICENSE-MIT",
+      "Rust/encoding_rs-0.8.35/LICENSE-WHATWG"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "enigo",
+    "version": "0.6.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/enigo-0.6.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "enum-map",
+    "version": "2.7.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "enum-map-derive",
+    "version": "0.17.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "env_filter",
+    "version": "0.1.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/env_filter-0.1.4/LICENSE-APACHE",
+      "Rust/env_filter-0.1.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "equivalent",
+    "version": "1.0.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/equivalent-1.0.2/LICENSE-APACHE",
+      "Rust/equivalent-1.0.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "erased-serde",
+    "version": "0.4.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/erased-serde-0.4.9/LICENSE-APACHE",
+      "Rust/erased-serde-0.4.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "error-code",
+    "version": "3.3.2",
+    "license": "BSL-1.0",
+    "notices": [
+      "Rust/error-code-3.3.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "extended",
+    "version": "0.1.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/extended-0.1.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fallible-iterator",
+    "version": "0.3.0",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/fallible-iterator-0.3.0/LICENSE-APACHE",
+      "Rust/fallible-iterator-0.3.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fallible-streaming-iterator",
+    "version": "0.1.9",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/fallible-streaming-iterator-0.1.9/LICENSE-APACHE",
+      "Rust/fallible-streaming-iterator-0.1.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fastrand",
+    "version": "2.3.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/fastrand-2.3.0/LICENSE-APACHE",
+      "Rust/fastrand-2.3.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fax",
+    "version": "0.2.6",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fax_derive",
+    "version": "0.2.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fdeflate",
+    "version": "0.3.7",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/fdeflate-0.3.7/LICENSE-APACHE",
+      "Rust/fdeflate-0.3.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fern",
+    "version": "0.7.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/fern-0.7.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ferrous-opencc",
+    "version": "0.2.3",
+    "license": "Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ferrous-opencc-compiler",
+    "version": "0.1.0",
+    "license": "Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "find-msvc-tools",
+    "version": "0.1.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/find-msvc-tools-0.1.9/LICENSE-APACHE",
+      "Rust/find-msvc-tools-0.1.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "flate2",
+    "version": "1.1.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/flate2-1.1.9/LICENSE-APACHE",
+      "Rust/flate2-1.1.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fnv",
+    "version": "1.0.7",
+    "license": "Apache-2.0 / MIT",
+    "notices": [
+      "Rust/fnv-1.0.7/LICENSE-APACHE",
+      "Rust/fnv-1.0.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "foldhash",
+    "version": "0.1.5",
+    "license": "Zlib",
+    "notices": [
+      "Rust/foldhash-0.1.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "foldhash",
+    "version": "0.2.0",
+    "license": "Zlib",
+    "notices": [
+      "Rust/foldhash-0.2.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "form_urlencoded",
+    "version": "1.2.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/form_urlencoded-1.2.2/LICENSE-APACHE",
+      "Rust/form_urlencoded-1.2.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fst",
+    "version": "0.4.7",
+    "license": "Unlicense/MIT",
+    "notices": [
+      "Rust/fst-0.4.7/COPYING",
+      "Rust/fst-0.4.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "funty",
+    "version": "2.0.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/funty-2.0.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futf",
+    "version": "0.1.5",
+    "license": "MIT / Apache-2.0",
+    "notices": [
+      "Rust/futf-0.1.5/LICENSE-APACHE",
+      "Rust/futf-0.1.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-0.3.32/LICENSE-APACHE",
+      "Rust/futures-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-channel",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-channel-0.3.32/LICENSE-APACHE",
+      "Rust/futures-channel-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-core",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-core-0.3.32/LICENSE-APACHE",
+      "Rust/futures-core-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-executor",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-executor-0.3.32/LICENSE-APACHE",
+      "Rust/futures-executor-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-io",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-io-0.3.32/LICENSE-APACHE",
+      "Rust/futures-io-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-macro",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-macro-0.3.32/LICENSE-APACHE",
+      "Rust/futures-macro-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-sink",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-sink-0.3.32/LICENSE-APACHE",
+      "Rust/futures-sink-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-task",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-task-0.3.32/LICENSE-APACHE",
+      "Rust/futures-task-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "futures-util",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/futures-util-0.3.32/LICENSE-APACHE",
+      "Rust/futures-util-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "fxhash",
+    "version": "0.2.1",
+    "license": "Apache-2.0/MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "generic-array",
+    "version": "0.14.7",
+    "license": "MIT",
+    "notices": [
+      "Rust/generic-array-0.14.7/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "gethostname",
+    "version": "1.1.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/gethostname-1.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "getrandom",
+    "version": "0.1.16",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/getrandom-0.1.16/LICENSE-APACHE",
+      "Rust/getrandom-0.1.16/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "getrandom",
+    "version": "0.2.17",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/getrandom-0.2.17/LICENSE-APACHE",
+      "Rust/getrandom-0.2.17/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "getrandom",
+    "version": "0.3.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/getrandom-0.3.4/LICENSE-APACHE",
+      "Rust/getrandom-0.3.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "getrandom",
+    "version": "0.4.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/getrandom-0.4.1/LICENSE-APACHE",
+      "Rust/getrandom-0.4.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "glob",
+    "version": "0.3.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/glob-0.3.3/LICENSE-APACHE",
+      "Rust/glob-0.3.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "global-hotkey",
+    "version": "0.8.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/global-hotkey-0.8.0/LICENSE-APACHE",
+      "Rust/global-hotkey-0.8.0/LICENSE-MIT",
+      "Rust/global-hotkey-0.8.0/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "h2",
+    "version": "0.4.13",
+    "license": "MIT",
+    "notices": [
+      "Rust/h2-0.4.13/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "half",
+    "version": "2.7.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/half-2.7.1/LICENSE-APACHE",
+      "Rust/half-2.7.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "handy-cpal",
+    "version": "0.18.2",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/handy-cpal-0.18.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "handy-keys",
+    "version": "0.3.4",
+    "license": "MIT",
+    "notices": [
+      "Rust/handy-keys-0.3.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "handy-recorder",
+    "version": "0.1.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/handy-recorder-0.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hashbrown",
+    "version": "0.12.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/hashbrown-0.12.3/LICENSE-APACHE",
+      "Rust/hashbrown-0.12.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hashbrown",
+    "version": "0.14.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/hashbrown-0.14.5/LICENSE-APACHE",
+      "Rust/hashbrown-0.14.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hashbrown",
+    "version": "0.15.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/hashbrown-0.15.5/LICENSE-APACHE",
+      "Rust/hashbrown-0.15.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hashbrown",
+    "version": "0.16.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/hashbrown-0.16.1/LICENSE-APACHE",
+      "Rust/hashbrown-0.16.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hashlink",
+    "version": "0.10.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/hashlink-0.10.0/LICENSE-APACHE",
+      "Rust/hashlink-0.10.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "heck",
+    "version": "0.4.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/heck-0.4.1/LICENSE-APACHE",
+      "Rust/heck-0.4.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "heck",
+    "version": "0.5.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/heck-0.5.0/LICENSE-APACHE",
+      "Rust/heck-0.5.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hex",
+    "version": "0.4.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/hex-0.4.3/LICENSE-APACHE",
+      "Rust/hex-0.4.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hf-hub",
+    "version": "0.5.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/hf-hub-0.5.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hound",
+    "version": "3.5.1",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/hound-3.5.1/license"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "html5ever",
+    "version": "0.29.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/html5ever-0.29.1/LICENSE-APACHE",
+      "Rust/html5ever-0.29.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "html5ever",
+    "version": "0.38.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/html5ever-0.38.0/LICENSE-APACHE",
+      "Rust/html5ever-0.38.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "http",
+    "version": "1.4.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/http-1.4.0/LICENSE-APACHE",
+      "Rust/http-1.4.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "http-body",
+    "version": "1.0.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/http-body-1.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "http-body-util",
+    "version": "0.1.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/http-body-util-0.1.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "http-range",
+    "version": "0.1.5",
+    "license": "MIT",
+    "notices": [
+      "Rust/http-range-0.1.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "httparse",
+    "version": "1.10.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/httparse-1.10.1/LICENSE-APACHE",
+      "Rust/httparse-1.10.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hyper",
+    "version": "1.8.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/hyper-1.8.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hyper-rustls",
+    "version": "0.27.7",
+    "license": "Apache-2.0 OR ISC OR MIT",
+    "notices": [
+      "Rust/hyper-rustls-0.27.7/LICENSE",
+      "Rust/hyper-rustls-0.27.7/LICENSE-APACHE",
+      "Rust/hyper-rustls-0.27.7/LICENSE-ISC",
+      "Rust/hyper-rustls-0.27.7/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hyper-tls",
+    "version": "0.6.0",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/hyper-tls-0.6.0/LICENSE-APACHE",
+      "Rust/hyper-tls-0.6.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "hyper-util",
+    "version": "0.1.20",
+    "license": "MIT",
+    "notices": [
+      "Rust/hyper-util-0.1.20/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ico",
+    "version": "0.5.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/ico-0.5.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "icu_collections",
+    "version": "2.1.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/icu_collections-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "icu_locale_core",
+    "version": "2.1.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/icu_locale_core-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "icu_normalizer",
+    "version": "2.1.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/icu_normalizer-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "icu_normalizer_data",
+    "version": "2.1.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/icu_normalizer_data-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "icu_properties",
+    "version": "2.1.2",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/icu_properties-2.1.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "icu_properties_data",
+    "version": "2.1.2",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/icu_properties_data-2.1.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "icu_provider",
+    "version": "2.1.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/icu_provider-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ident_case",
+    "version": "1.0.1",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/ident_case-1.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "idna",
+    "version": "1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/idna-1.1.0/LICENSE-APACHE",
+      "Rust/idna-1.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "idna_adapter",
+    "version": "1.2.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/idna_adapter-1.2.1/LICENSE-APACHE",
+      "Rust/idna_adapter-1.2.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "image",
+    "version": "0.25.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/image-0.25.9/LICENSE-APACHE",
+      "Rust/image-0.25.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "indexmap",
+    "version": "1.9.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/indexmap-1.9.3/LICENSE-APACHE",
+      "Rust/indexmap-1.9.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "indexmap",
+    "version": "2.13.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/indexmap-2.13.0/LICENSE-APACHE",
+      "Rust/indexmap-2.13.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "indicatif",
+    "version": "0.18.4",
+    "license": "MIT",
+    "notices": [
+      "Rust/indicatif-0.18.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "infer",
+    "version": "0.19.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/infer-0.19.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ipnet",
+    "version": "2.11.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ipnet-2.11.0/LICENSE-APACHE",
+      "Rust/ipnet-2.11.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "iri-string",
+    "version": "0.7.10",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/iri-string-0.7.10/LICENSE-APACHE.txt",
+      "Rust/iri-string-0.7.10/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "is_terminal_polyfill",
+    "version": "1.70.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/is_terminal_polyfill-1.70.2/LICENSE-APACHE",
+      "Rust/is_terminal_polyfill-1.70.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "isolang",
+    "version": "2.4.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/isolang-2.4.0/LICENCE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "itoa",
+    "version": "1.0.17",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/itoa-1.0.17/LICENSE-APACHE",
+      "Rust/itoa-1.0.17/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "js-sys",
+    "version": "0.3.87",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/js-sys-0.3.87/LICENSE-APACHE",
+      "Rust/js-sys-0.3.87/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "json-patch",
+    "version": "3.0.1",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/json-patch-3.0.1/LICENSE-APACHE",
+      "Rust/json-patch-3.0.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "jsonptr",
+    "version": "0.6.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/jsonptr-0.6.3/LICENSE-APACHE",
+      "Rust/jsonptr-0.6.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "keyboard-types",
+    "version": "0.7.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/keyboard-types-0.7.0/LICENSE-APACHE",
+      "Rust/keyboard-types-0.7.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "kuchikiki",
+    "version": "0.8.8-speedreader",
+    "license": "MIT",
+    "notices": [
+      "Rust/kuchikiki-0.8.8-speedreader/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "lazy_static",
+    "version": "1.5.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/lazy_static-1.5.0/LICENSE-APACHE",
+      "Rust/lazy_static-1.5.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "libc",
+    "version": "0.2.182",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/libc-0.2.182/LICENSE-APACHE",
+      "Rust/libc-0.2.182/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "libm",
+    "version": "0.2.16",
+    "license": "MIT",
+    "notices": [
+      "Rust/libm-0.2.16/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "libsqlite3-sys",
+    "version": "0.35.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/libsqlite3-sys-0.35.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "litemap",
+    "version": "0.8.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/litemap-0.8.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "litrs",
+    "version": "1.0.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/litrs-1.0.0/LICENSE-APACHE",
+      "Rust/litrs-1.0.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "lock_api",
+    "version": "0.4.14",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/lock_api-0.4.14/LICENSE-APACHE",
+      "Rust/lock_api-0.4.14/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "log",
+    "version": "0.4.29",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/log-0.4.29/LICENSE-APACHE",
+      "Rust/log-0.4.29/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "mac",
+    "version": "0.1.1",
+    "license": "MIT/Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "markup5ever",
+    "version": "0.14.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/markup5ever-0.14.1/LICENSE-APACHE",
+      "Rust/markup5ever-0.14.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "markup5ever",
+    "version": "0.38.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/markup5ever-0.38.0/LICENSE-APACHE",
+      "Rust/markup5ever-0.38.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "match_token",
+    "version": "0.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "matches",
+    "version": "0.1.10",
+    "license": "MIT",
+    "notices": [
+      "Rust/matches-0.1.10/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "memchr",
+    "version": "2.8.0",
+    "license": "Unlicense OR MIT",
+    "notices": [
+      "Rust/memchr-2.8.0/COPYING",
+      "Rust/memchr-2.8.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "mime",
+    "version": "0.3.17",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/mime-0.3.17/LICENSE-APACHE",
+      "Rust/mime-0.3.17/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "minisign-verify",
+    "version": "0.2.4",
+    "license": "MIT",
+    "notices": [
+      "Rust/minisign-verify-0.2.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "miniz_oxide",
+    "version": "0.8.9",
+    "license": "MIT OR Zlib OR Apache-2.0",
+    "notices": [
+      "Rust/miniz_oxide-0.8.9/LICENSE",
+      "Rust/miniz_oxide-0.8.9/LICENSE-APACHE.md",
+      "Rust/miniz_oxide-0.8.9/LICENSE-MIT.md",
+      "Rust/miniz_oxide-0.8.9/LICENSE-ZLIB.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "mio",
+    "version": "1.1.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/mio-1.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "moxcms",
+    "version": "0.7.11",
+    "license": "BSD-3-Clause OR Apache-2.0",
+    "notices": [
+      "Rust/moxcms-0.7.11/LICENSE-APACHE.md",
+      "Rust/moxcms-0.7.11/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "muda",
+    "version": "0.19.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/muda-0.19.3/LICENSE-APACHE",
+      "Rust/muda-0.19.3/LICENSE-MIT",
+      "Rust/muda-0.19.3/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "native-tls",
+    "version": "0.2.18",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/native-tls-0.2.18/LICENSE-APACHE",
+      "Rust/native-tls-0.2.18/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "natural",
+    "version": "0.5.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/natural-0.5.0/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "new_debug_unreachable",
+    "version": "1.0.6",
+    "license": "MIT",
+    "notices": [
+      "Rust/new_debug_unreachable-1.0.6/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "nodrop",
+    "version": "0.1.14",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/nodrop-0.1.14/LICENSE-APACHE",
+      "Rust/nodrop-0.1.14/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "nu-ansi-term",
+    "version": "0.50.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/nu-ansi-term-0.50.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "num-bigint",
+    "version": "0.4.6",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/num-bigint-0.4.6/LICENSE-APACHE",
+      "Rust/num-bigint-0.4.6/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "num-complex",
+    "version": "0.4.6",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/num-complex-0.4.6/LICENSE-APACHE",
+      "Rust/num-complex-0.4.6/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "num-conv",
+    "version": "0.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/num-conv-0.2.0/LICENSE-Apache",
+      "Rust/num-conv-0.2.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "num-integer",
+    "version": "0.1.46",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/num-integer-0.1.46/LICENSE-APACHE",
+      "Rust/num-integer-0.1.46/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "num-rational",
+    "version": "0.4.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/num-rational-0.4.2/LICENSE-APACHE",
+      "Rust/num-rational-0.4.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "num-traits",
+    "version": "0.2.19",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/num-traits-0.2.19/LICENSE-APACHE",
+      "Rust/num-traits-0.2.19/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "num_cpus",
+    "version": "1.17.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/num_cpus-1.17.0/LICENSE-APACHE",
+      "Rust/num_cpus-1.17.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "once_cell",
+    "version": "1.21.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/once_cell-1.21.3/LICENSE-APACHE",
+      "Rust/once_cell-1.21.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "once_cell_polyfill",
+    "version": "1.70.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/once_cell_polyfill-1.70.2/LICENSE-APACHE",
+      "Rust/once_cell_polyfill-1.70.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "oorandom",
+    "version": "11.1.5",
+    "license": "MIT",
+    "notices": [
+      "Rust/oorandom-11.1.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "open",
+    "version": "5.3.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/open-5.3.3/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "option-ext",
+    "version": "0.2.0",
+    "license": "MPL-2.0",
+    "notices": [
+      "Rust/option-ext-0.2.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "os_info",
+    "version": "3.14.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/os_info-3.14.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "parking_lot",
+    "version": "0.12.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/parking_lot-0.12.5/LICENSE-APACHE",
+      "Rust/parking_lot-0.12.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "parking_lot_core",
+    "version": "0.9.12",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/parking_lot_core-0.9.12/LICENSE-APACHE",
+      "Rust/parking_lot_core-0.9.12/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "paste",
+    "version": "1.0.15",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/paste-1.0.15/LICENSE-APACHE",
+      "Rust/paste-1.0.15/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "pem-rfc7468",
+    "version": "0.7.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/pem-rfc7468-0.7.0/LICENSE-APACHE",
+      "Rust/pem-rfc7468-0.7.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "percent-encoding",
+    "version": "2.3.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/percent-encoding-2.3.2/LICENSE-APACHE",
+      "Rust/percent-encoding-2.3.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf",
+    "version": "0.8.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf",
+    "version": "0.10.1",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf",
+    "version": "0.11.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf-0.11.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf",
+    "version": "0.13.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf-0.13.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_codegen",
+    "version": "0.8.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_codegen",
+    "version": "0.11.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf_codegen-0.11.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_codegen",
+    "version": "0.13.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf_codegen-0.13.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_generator",
+    "version": "0.8.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_generator",
+    "version": "0.10.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_generator",
+    "version": "0.11.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf_generator-0.11.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_generator",
+    "version": "0.13.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf_generator-0.13.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_macros",
+    "version": "0.10.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_macros",
+    "version": "0.13.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf_macros-0.13.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_shared",
+    "version": "0.8.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_shared",
+    "version": "0.10.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_shared",
+    "version": "0.11.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf_shared-0.11.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "phf_shared",
+    "version": "0.13.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/phf_shared-0.13.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "pin-project-lite",
+    "version": "0.2.16",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/pin-project-lite-0.2.16/LICENSE-APACHE",
+      "Rust/pin-project-lite-0.2.16/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "pin-utils",
+    "version": "0.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/pin-utils-0.1.0/LICENSE-APACHE",
+      "Rust/pin-utils-0.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "pkg-config",
+    "version": "0.3.32",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/pkg-config-0.3.32/LICENSE-APACHE",
+      "Rust/pkg-config-0.3.32/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "plist",
+    "version": "1.8.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/plist-1.8.0/LICENCE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "png",
+    "version": "0.17.16",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/png-0.17.16/LICENSE-APACHE",
+      "Rust/png-0.17.16/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "png",
+    "version": "0.18.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/png-0.18.1/LICENSE-APACHE",
+      "Rust/png-0.18.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "portable-atomic",
+    "version": "1.13.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/portable-atomic-1.13.1/LICENSE-APACHE",
+      "Rust/portable-atomic-1.13.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "potential_utf",
+    "version": "0.1.4",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/potential_utf-0.1.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "powerfmt",
+    "version": "0.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/powerfmt-0.2.0/LICENSE-Apache",
+      "Rust/powerfmt-0.2.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ppv-lite86",
+    "version": "0.2.21",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ppv-lite86-0.2.21/LICENSE-APACHE",
+      "Rust/ppv-lite86-0.2.21/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "precomputed-hash",
+    "version": "0.1.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/precomputed-hash-0.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "primal-check",
+    "version": "0.3.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/primal-check-0.3.4/LICENSE-APACHE",
+      "Rust/primal-check-0.3.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "proc-macro-crate",
+    "version": "3.4.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/proc-macro-crate-3.4.0/LICENSE-APACHE",
+      "Rust/proc-macro-crate-3.4.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "proc-macro-hack",
+    "version": "0.5.20+deprecated",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/proc-macro-hack-0.5.20_deprecated/LICENSE-APACHE",
+      "Rust/proc-macro-hack-0.5.20_deprecated/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "proc-macro2",
+    "version": "1.0.106",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/proc-macro2-1.0.106/LICENSE-APACHE",
+      "Rust/proc-macro2-1.0.106/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ptr_meta",
+    "version": "0.1.4",
+    "license": "MIT",
+    "notices": [
+      "Rust/ptr_meta-0.1.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ptr_meta_derive",
+    "version": "0.1.4",
+    "license": "MIT",
+    "notices": [
+      "Rust/ptr_meta_derive-0.1.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "pxfm",
+    "version": "0.1.27",
+    "license": "BSD-3-Clause OR Apache-2.0",
+    "notices": [
+      "Rust/pxfm-0.1.27/LICENSE-APACHE.md",
+      "Rust/pxfm-0.1.27/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "quick-error",
+    "version": "2.0.1",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/quick-error-2.0.1/LICENSE-APACHE",
+      "Rust/quick-error-2.0.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "quick-xml",
+    "version": "0.38.4",
+    "license": "MIT",
+    "notices": [
+      "Rust/quick-xml-0.38.4/LICENSE-MIT.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "quote",
+    "version": "1.0.44",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/quote-1.0.44/LICENSE-APACHE",
+      "Rust/quote-1.0.44/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "radium",
+    "version": "0.7.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/radium-0.7.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand",
+    "version": "0.7.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand-0.7.3/COPYRIGHT",
+      "Rust/rand-0.7.3/LICENSE-APACHE",
+      "Rust/rand-0.7.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand",
+    "version": "0.8.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand-0.8.5/COPYRIGHT",
+      "Rust/rand-0.8.5/LICENSE-APACHE",
+      "Rust/rand-0.8.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand",
+    "version": "0.9.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand-0.9.4/COPYRIGHT",
+      "Rust/rand-0.9.4/LICENSE-APACHE",
+      "Rust/rand-0.9.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand_chacha",
+    "version": "0.2.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand_chacha-0.2.2/COPYRIGHT",
+      "Rust/rand_chacha-0.2.2/LICENSE-APACHE",
+      "Rust/rand_chacha-0.2.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand_chacha",
+    "version": "0.3.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand_chacha-0.3.1/COPYRIGHT",
+      "Rust/rand_chacha-0.3.1/LICENSE-APACHE",
+      "Rust/rand_chacha-0.3.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand_chacha",
+    "version": "0.9.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand_chacha-0.9.0/COPYRIGHT",
+      "Rust/rand_chacha-0.9.0/LICENSE-APACHE",
+      "Rust/rand_chacha-0.9.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand_core",
+    "version": "0.5.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand_core-0.5.1/COPYRIGHT",
+      "Rust/rand_core-0.5.1/LICENSE-APACHE",
+      "Rust/rand_core-0.5.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand_core",
+    "version": "0.6.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand_core-0.6.4/COPYRIGHT",
+      "Rust/rand_core-0.6.4/LICENSE-APACHE",
+      "Rust/rand_core-0.6.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand_core",
+    "version": "0.9.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand_core-0.9.5/COPYRIGHT",
+      "Rust/rand_core-0.9.5/LICENSE-APACHE",
+      "Rust/rand_core-0.9.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rand_pcg",
+    "version": "0.2.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rand_pcg-0.2.1/COPYRIGHT",
+      "Rust/rand_pcg-0.2.1/LICENSE-APACHE",
+      "Rust/rand_pcg-0.2.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "raw-window-handle",
+    "version": "0.6.2",
+    "license": "MIT OR Apache-2.0 OR Zlib",
+    "notices": [
+      "Rust/raw-window-handle-0.6.2/LICENSE-APACHE.md",
+      "Rust/raw-window-handle-0.6.2/LICENSE-MIT.md",
+      "Rust/raw-window-handle-0.6.2/LICENSE-ZLIB.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rdev",
+    "version": "0.5.0-2",
+    "license": "MIT",
+    "notices": [
+      "Rust/rdev-0.5.0-2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "realfft",
+    "version": "3.5.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ref-cast",
+    "version": "1.0.25",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ref-cast-1.0.25/LICENSE-APACHE",
+      "Rust/ref-cast-1.0.25/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ref-cast-impl",
+    "version": "1.0.25",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ref-cast-impl-1.0.25/LICENSE-APACHE",
+      "Rust/ref-cast-impl-1.0.25/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "regex",
+    "version": "1.12.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/regex-1.12.3/LICENSE-APACHE",
+      "Rust/regex-1.12.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "regex-automata",
+    "version": "0.4.14",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/regex-automata-0.4.14/LICENSE-APACHE",
+      "Rust/regex-automata-0.4.14/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "regex-syntax",
+    "version": "0.8.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/regex-syntax-0.8.9/LICENSE-APACHE",
+      "Rust/regex-syntax-0.8.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rend",
+    "version": "0.4.2",
+    "license": "MIT",
+    "notices": [
+      "Rust/rend-0.4.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "reqwest",
+    "version": "0.12.28",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/reqwest-0.12.28/LICENSE-APACHE",
+      "Rust/reqwest-0.12.28/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "reqwest",
+    "version": "0.13.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/reqwest-0.13.2/LICENSE-APACHE",
+      "Rust/reqwest-0.13.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rfd",
+    "version": "0.16.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/rfd-0.16.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ring",
+    "version": "0.17.14",
+    "license": "Apache-2.0 AND ISC",
+    "notices": [
+      "Rust/ring-0.17.14/LICENSE",
+      "Rust/ring-0.17.14/LICENSE-BoringSSL",
+      "Rust/ring-0.17.14/LICENSE-other-bits"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rkyv",
+    "version": "0.7.46",
+    "license": "MIT",
+    "notices": [
+      "Rust/rkyv-0.7.46/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rkyv_derive",
+    "version": "0.7.46",
+    "license": "MIT",
+    "notices": [
+      "Rust/rkyv_derive-0.7.46/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rodio",
+    "version": "0.23.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rodio-0.23.0/LICENSE-APACHE",
+      "Rust/rodio-0.23.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rtrb",
+    "version": "0.4.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rtrb-0.4.0/LICENSE-APACHE",
+      "Rust/rtrb-0.4.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rubato",
+    "version": "5.0.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rubato-5.0.0/LICENSE-APACHE",
+      "Rust/rubato-5.0.0/LICENSE-MIT",
+      "Rust/rubato-5.0.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rusqlite",
+    "version": "0.37.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/rusqlite-0.37.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rusqlite_migration",
+    "version": "2.3.0",
+    "license": "Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rust-stemmers",
+    "version": "1.2.0",
+    "license": "MIT/BSD-3-Clause",
+    "notices": [
+      "Rust/rust-stemmers-1.2.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rust_decimal",
+    "version": "1.40.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/rust_decimal-1.40.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustc-hash",
+    "version": "2.1.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/rustc-hash-2.1.3/LICENSE-APACHE",
+      "Rust/rustc-hash-2.1.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustc_version",
+    "version": "0.4.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rustc_version-0.4.1/LICENSE-APACHE",
+      "Rust/rustc_version-0.4.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustfft",
+    "version": "6.4.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rustfft-6.4.1/LICENSE-APACHE",
+      "Rust/rustfft-6.4.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustls",
+    "version": "0.23.36",
+    "license": "Apache-2.0 OR ISC OR MIT",
+    "notices": [
+      "Rust/rustls-0.23.36/LICENSE-APACHE",
+      "Rust/rustls-0.23.36/LICENSE-ISC",
+      "Rust/rustls-0.23.36/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustls-pki-types",
+    "version": "1.14.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rustls-pki-types-1.14.0/LICENSE-APACHE",
+      "Rust/rustls-pki-types-1.14.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustls-platform-verifier",
+    "version": "0.6.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rustls-platform-verifier-0.6.2/LICENSE-APACHE",
+      "Rust/rustls-platform-verifier-0.6.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustls-webpki",
+    "version": "0.103.9",
+    "license": "ISC",
+    "notices": [
+      "Rust/rustls-webpki-0.103.9/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "rustversion",
+    "version": "1.0.22",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/rustversion-1.0.22/LICENSE-APACHE",
+      "Rust/rustversion-1.0.22/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ryu",
+    "version": "1.0.23",
+    "license": "Apache-2.0 OR BSL-1.0",
+    "notices": [
+      "Rust/ryu-1.0.23/LICENSE-APACHE",
+      "Rust/ryu-1.0.23/LICENSE-BOOST"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "same-file",
+    "version": "1.0.6",
+    "license": "Unlicense/MIT",
+    "notices": [
+      "Rust/same-file-1.0.6/COPYING",
+      "Rust/same-file-1.0.6/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "schannel",
+    "version": "0.1.28",
+    "license": "MIT",
+    "notices": [
+      "Rust/schannel-0.1.28/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "schemars",
+    "version": "0.8.22",
+    "license": "MIT",
+    "notices": [
+      "Rust/schemars-0.8.22/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "schemars",
+    "version": "0.9.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/schemars-0.9.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "schemars",
+    "version": "1.2.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/schemars-1.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "schemars_derive",
+    "version": "0.8.22",
+    "license": "MIT",
+    "notices": [
+      "Rust/schemars_derive-0.8.22/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "scopeguard",
+    "version": "1.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/scopeguard-1.2.0/LICENSE-APACHE",
+      "Rust/scopeguard-1.2.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "seahash",
+    "version": "4.1.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "selectors",
+    "version": "0.24.0",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "selectors",
+    "version": "0.36.1",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "semver",
+    "version": "1.0.27",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/semver-1.0.27/LICENSE-APACHE",
+      "Rust/semver-1.0.27/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde",
+    "version": "1.0.228",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde-1.0.228/LICENSE-APACHE",
+      "Rust/serde-1.0.228/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde-untagged",
+    "version": "0.1.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde-untagged-0.1.9/LICENSE-APACHE",
+      "Rust/serde-untagged-0.1.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_core",
+    "version": "1.0.228",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_core-1.0.228/LICENSE-APACHE",
+      "Rust/serde_core-1.0.228/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_derive",
+    "version": "1.0.228",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_derive-1.0.228/LICENSE-APACHE",
+      "Rust/serde_derive-1.0.228/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_derive_internals",
+    "version": "0.29.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_derive_internals-0.29.1/LICENSE-APACHE",
+      "Rust/serde_derive_internals-0.29.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_json",
+    "version": "1.0.149",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_json-1.0.149/LICENSE-APACHE",
+      "Rust/serde_json-1.0.149/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_repr",
+    "version": "0.1.20",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_repr-0.1.20/LICENSE-APACHE",
+      "Rust/serde_repr-0.1.20/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_spanned",
+    "version": "1.0.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_spanned-1.0.4/LICENSE-APACHE",
+      "Rust/serde_spanned-1.0.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_urlencoded",
+    "version": "0.7.1",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/serde_urlencoded-0.7.1/LICENSE-APACHE",
+      "Rust/serde_urlencoded-0.7.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_with",
+    "version": "3.16.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_with-3.16.1/LICENSE-APACHE",
+      "Rust/serde_with-3.16.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serde_with_macros",
+    "version": "3.16.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serde_with_macros-3.16.1/LICENSE-APACHE",
+      "Rust/serde_with_macros-3.16.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serialize-to-javascript",
+    "version": "0.1.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serialize-to-javascript-0.1.2/LICENSE-APACHE",
+      "Rust/serialize-to-javascript-0.1.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "serialize-to-javascript-impl",
+    "version": "0.1.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/serialize-to-javascript-impl-0.1.2/LICENSE-APACHE",
+      "Rust/serialize-to-javascript-impl-0.1.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "servo_arc",
+    "version": "0.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/servo_arc-0.2.0/LICENSE-APACHE",
+      "Rust/servo_arc-0.2.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "servo_arc",
+    "version": "0.4.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/servo_arc-0.4.3/LICENSE-APACHE",
+      "Rust/servo_arc-0.4.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "sha2",
+    "version": "0.10.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/sha2-0.10.9/LICENSE-APACHE",
+      "Rust/sha2-0.10.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "shlex",
+    "version": "1.3.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/shlex-1.3.0/LICENSE-APACHE",
+      "Rust/shlex-1.3.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "simd-adler32",
+    "version": "0.3.8",
+    "license": "MIT",
+    "notices": [
+      "Rust/simd-adler32-0.3.8/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "simdutf8",
+    "version": "0.1.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/simdutf8-0.1.5/LICENSE-Apache",
+      "Rust/simdutf8-0.1.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "siphasher",
+    "version": "0.3.11",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/siphasher-0.3.11/COPYING"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "siphasher",
+    "version": "1.0.2",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/siphasher-1.0.2/COPYING"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "slab",
+    "version": "0.4.12",
+    "license": "MIT",
+    "notices": [
+      "Rust/slab-0.4.12/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "smallvec",
+    "version": "1.15.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/smallvec-1.15.1/LICENSE-APACHE",
+      "Rust/smallvec-1.15.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "socket2",
+    "version": "0.6.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/socket2-0.6.2/LICENSE-APACHE",
+      "Rust/socket2-0.6.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "socks",
+    "version": "0.3.4",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/socks-0.3.4/LICENSE-APACHE",
+      "Rust/socks-0.3.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "softbuffer",
+    "version": "0.4.8",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/softbuffer-0.4.8/LICENSE-APACHE",
+      "Rust/softbuffer-0.4.8/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "specta",
+    "version": "2.0.0-rc.22",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "specta-macros",
+    "version": "2.0.0-rc.18",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "specta-serde",
+    "version": "0.0.9",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "specta-typescript",
+    "version": "0.0.9",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "stable_deref_trait",
+    "version": "1.2.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/stable_deref_trait-1.2.1/LICENSE-APACHE",
+      "Rust/stable_deref_trait-1.2.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "strength_reduce",
+    "version": "0.2.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/strength_reduce-0.2.4/LICENSE-APACHE",
+      "Rust/strength_reduce-0.2.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "string_cache",
+    "version": "0.8.9",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/string_cache-0.8.9/LICENSE-APACHE",
+      "Rust/string_cache-0.8.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "string_cache",
+    "version": "0.9.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/string_cache-0.9.0/LICENSE-APACHE",
+      "Rust/string_cache-0.9.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "string_cache_codegen",
+    "version": "0.5.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/string_cache_codegen-0.5.4/LICENSE-APACHE",
+      "Rust/string_cache_codegen-0.5.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "string_cache_codegen",
+    "version": "0.6.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/string_cache_codegen-0.6.1/LICENSE-APACHE",
+      "Rust/string_cache_codegen-0.6.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "strsim",
+    "version": "0.11.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/strsim-0.11.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "strum",
+    "version": "0.24.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/strum-0.24.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "strum_macros",
+    "version": "0.24.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/strum_macros-0.24.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "subtle",
+    "version": "2.6.1",
+    "license": "BSD-3-Clause",
+    "notices": [
+      "Rust/subtle-2.6.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-bundle-flac",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-bundle-mp3",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-codec-pcm",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-codec-vorbis",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-core",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-format-ogg",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-format-riff",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-metadata",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "symphonia-utils-xiph",
+    "version": "0.5.5",
+    "license": "MPL-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "syn",
+    "version": "1.0.109",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/syn-1.0.109/LICENSE-APACHE",
+      "Rust/syn-1.0.109/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "syn",
+    "version": "2.0.117",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/syn-2.0.117/LICENSE-APACHE",
+      "Rust/syn-2.0.117/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "sync_wrapper",
+    "version": "1.0.2",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/sync_wrapper-1.0.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "synstructure",
+    "version": "0.13.2",
+    "license": "MIT",
+    "notices": [
+      "Rust/synstructure-0.13.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "sys-locale",
+    "version": "0.3.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/sys-locale-0.3.2/LICENSE-APACHE",
+      "Rust/sys-locale-0.3.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tao",
+    "version": "0.35.3",
+    "license": "Apache-2.0",
+    "notices": [
+      "Rust/tao-0.35.3/LICENSE",
+      "Rust/tao-0.35.3/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tap",
+    "version": "1.0.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/tap-1.0.1/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri",
+    "version": "2.11.5",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-2.11.5/LICENSE_APACHE-2.0",
+      "Rust/tauri-2.11.5/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-build",
+    "version": "2.6.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-build-2.6.3/LICENSE_APACHE-2.0",
+      "Rust/tauri-build-2.6.3/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-codegen",
+    "version": "2.6.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-codegen-2.6.3/LICENSE_APACHE-2.0",
+      "Rust/tauri-codegen-2.6.3/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-macros",
+    "version": "2.6.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-macros-2.6.3/LICENSE_APACHE-2.0",
+      "Rust/tauri-macros-2.6.3/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin",
+    "version": "2.5.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-autostart",
+    "version": "2.5.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-autostart-2.5.1/LICENSE.spdx",
+      "Rust/tauri-plugin-autostart-2.5.1/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-autostart-2.5.1/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-clipboard-manager",
+    "version": "2.3.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-clipboard-manager-2.3.2/LICENSE.spdx",
+      "Rust/tauri-plugin-clipboard-manager-2.3.2/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-clipboard-manager-2.3.2/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-dialog",
+    "version": "2.6.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-dialog-2.6.0/LICENSE.spdx",
+      "Rust/tauri-plugin-dialog-2.6.0/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-dialog-2.6.0/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-fs",
+    "version": "2.4.5",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-fs-2.4.5/LICENSE.spdx",
+      "Rust/tauri-plugin-fs-2.4.5/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-fs-2.4.5/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-global-shortcut",
+    "version": "2.3.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-global-shortcut-2.3.2/LICENSE.spdx",
+      "Rust/tauri-plugin-global-shortcut-2.3.2/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-global-shortcut-2.3.2/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-log",
+    "version": "2.8.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-log-2.8.0/LICENSE.spdx",
+      "Rust/tauri-plugin-log-2.8.0/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-log-2.8.0/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-macos-permissions",
+    "version": "2.3.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/tauri-plugin-macos-permissions-2.3.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-opener",
+    "version": "2.5.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-opener-2.5.3/LICENSE.spdx",
+      "Rust/tauri-plugin-opener-2.5.3/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-opener-2.5.3/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-os",
+    "version": "2.3.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-os-2.3.2/LICENSE.spdx",
+      "Rust/tauri-plugin-os-2.3.2/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-os-2.3.2/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-process",
+    "version": "2.3.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-process-2.3.1/LICENSE.spdx",
+      "Rust/tauri-plugin-process-2.3.1/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-process-2.3.1/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-single-instance",
+    "version": "2.4.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-single-instance-2.4.0/LICENSE.spdx",
+      "Rust/tauri-plugin-single-instance-2.4.0/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-single-instance-2.4.0/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-store",
+    "version": "2.4.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-store-2.4.2/LICENSE.spdx",
+      "Rust/tauri-plugin-store-2.4.2/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-store-2.4.2/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-plugin-updater",
+    "version": "2.10.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-plugin-updater-2.10.1/LICENSE.spdx",
+      "Rust/tauri-plugin-updater-2.10.1/LICENSE_APACHE-2.0",
+      "Rust/tauri-plugin-updater-2.10.1/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-runtime",
+    "version": "2.11.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-runtime-2.11.3/LICENSE_APACHE-2.0",
+      "Rust/tauri-runtime-2.11.3/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-runtime-wry",
+    "version": "2.11.4",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-runtime-wry-2.11.4/LICENSE_APACHE-2.0",
+      "Rust/tauri-runtime-wry-2.11.4/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-specta",
+    "version": "2.0.0-rc.21",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-specta-macros",
+    "version": "2.0.0-rc.16",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-utils",
+    "version": "2.9.3",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tauri-utils-2.9.3/LICENSE_APACHE-2.0",
+      "Rust/tauri-utils-2.9.3/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tauri-winres",
+    "version": "0.3.5",
+    "license": "MIT",
+    "notices": [
+      "Rust/tauri-winres-0.3.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tempfile",
+    "version": "3.25.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/tempfile-3.25.0/LICENSE-APACHE",
+      "Rust/tempfile-3.25.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tendril",
+    "version": "0.4.3",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/tendril-0.4.3/LICENSE-APACHE",
+      "Rust/tendril-0.4.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tendril",
+    "version": "0.5.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/tendril-0.5.1/LICENSE-APACHE",
+      "Rust/tendril-0.5.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "thiserror",
+    "version": "1.0.69",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/thiserror-1.0.69/LICENSE-APACHE",
+      "Rust/thiserror-1.0.69/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "thiserror",
+    "version": "2.0.18",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/thiserror-2.0.18/LICENSE-APACHE",
+      "Rust/thiserror-2.0.18/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "thiserror-impl",
+    "version": "1.0.69",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/thiserror-impl-1.0.69/LICENSE-APACHE",
+      "Rust/thiserror-impl-1.0.69/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "thiserror-impl",
+    "version": "2.0.18",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/thiserror-impl-2.0.18/LICENSE-APACHE",
+      "Rust/thiserror-impl-2.0.18/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tiff",
+    "version": "0.10.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/tiff-0.10.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "time",
+    "version": "0.3.47",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/time-0.3.47/LICENSE-Apache",
+      "Rust/time-0.3.47/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "time-core",
+    "version": "0.1.8",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/time-core-0.1.8/LICENSE-Apache",
+      "Rust/time-core-0.1.8/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "time-macros",
+    "version": "0.2.27",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/time-macros-0.2.27/LICENSE-Apache",
+      "Rust/time-macros-0.2.27/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tinystr",
+    "version": "0.8.2",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/tinystr-0.8.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tinyvec",
+    "version": "1.10.0",
+    "license": "Zlib OR Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/tinyvec-1.10.0/LICENSE-APACHE.md",
+      "Rust/tinyvec-1.10.0/LICENSE-MIT.md",
+      "Rust/tinyvec-1.10.0/LICENSE-ZLIB.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tinyvec_macros",
+    "version": "0.1.1",
+    "license": "MIT OR Apache-2.0 OR Zlib",
+    "notices": [
+      "Rust/tinyvec_macros-0.1.1/LICENSE-APACHE.md",
+      "Rust/tinyvec_macros-0.1.1/LICENSE-MIT.md",
+      "Rust/tinyvec_macros-0.1.1/LICENSE-ZLIB.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tokio",
+    "version": "1.49.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/tokio-1.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tokio-macros",
+    "version": "2.6.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/tokio-macros-2.6.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tokio-native-tls",
+    "version": "0.3.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/tokio-native-tls-0.3.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tokio-rustls",
+    "version": "0.26.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/tokio-rustls-0.26.4/LICENSE-APACHE",
+      "Rust/tokio-rustls-0.26.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tokio-util",
+    "version": "0.7.18",
+    "license": "MIT",
+    "notices": [
+      "Rust/tokio-util-0.7.18/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "toml",
+    "version": "0.9.12+spec-1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/toml-0.9.12_spec-1.1.0/LICENSE-APACHE",
+      "Rust/toml-0.9.12_spec-1.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "toml_datetime",
+    "version": "0.7.5+spec-1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/toml_datetime-0.7.5_spec-1.1.0/LICENSE-APACHE",
+      "Rust/toml_datetime-0.7.5_spec-1.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "toml_edit",
+    "version": "0.23.10+spec-1.0.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/toml_edit-0.23.10_spec-1.0.0/LICENSE-APACHE",
+      "Rust/toml_edit-0.23.10_spec-1.0.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "toml_parser",
+    "version": "1.0.9+spec-1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/toml_parser-1.0.9_spec-1.1.0/LICENSE-APACHE",
+      "Rust/toml_parser-1.0.9_spec-1.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "toml_writer",
+    "version": "1.0.6+spec-1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/toml_writer-1.0.6_spec-1.1.0/LICENSE-APACHE",
+      "Rust/toml_writer-1.0.6_spec-1.1.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tower",
+    "version": "0.5.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/tower-0.5.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tower-http",
+    "version": "0.6.8",
+    "license": "MIT",
+    "notices": [
+      "Rust/tower-http-0.6.8/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tower-layer",
+    "version": "0.3.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/tower-layer-0.3.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tower-service",
+    "version": "0.3.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/tower-service-0.3.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tracing",
+    "version": "0.1.44",
+    "license": "MIT",
+    "notices": [
+      "Rust/tracing-0.1.44/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tracing-attributes",
+    "version": "0.1.31",
+    "license": "MIT",
+    "notices": [
+      "Rust/tracing-attributes-0.1.31/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tracing-core",
+    "version": "0.1.36",
+    "license": "MIT",
+    "notices": [
+      "Rust/tracing-core-0.1.36/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "transcribe-cpp",
+    "version": "0.4.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/transcribe-cpp-0.4.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "transcribe-cpp-sys",
+    "version": "0.4.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/transcribe-cpp-sys-0.4.0/LICENSE",
+      "Rust/transcribe-cpp-sys-0.4.0/THIRD-PARTY-LICENSES.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "transpose",
+    "version": "0.2.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/transpose-0.2.3/LICENSE-APACHE",
+      "Rust/transpose-0.2.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "tray-icon",
+    "version": "0.24.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/tray-icon-0.24.1/LICENSE-APACHE",
+      "Rust/tray-icon-0.24.1/LICENSE-MIT",
+      "Rust/tray-icon-0.24.1/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "try-lock",
+    "version": "0.2.5",
+    "license": "MIT",
+    "notices": [
+      "Rust/try-lock-0.2.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "typeid",
+    "version": "1.0.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/typeid-1.0.3/LICENSE-APACHE",
+      "Rust/typeid-1.0.3/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "typenum",
+    "version": "1.19.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/typenum-1.19.0/LICENSE",
+      "Rust/typenum-1.19.0/LICENSE-APACHE",
+      "Rust/typenum-1.19.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unic-char-property",
+    "version": "0.9.0",
+    "license": "MIT/Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unic-char-range",
+    "version": "0.9.0",
+    "license": "MIT/Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unic-common",
+    "version": "0.9.0",
+    "license": "MIT/Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unic-ucd-ident",
+    "version": "0.9.0",
+    "license": "MIT/Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unic-ucd-version",
+    "version": "0.9.0",
+    "license": "MIT/Apache-2.0",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unicode-ident",
+    "version": "1.0.24",
+    "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+    "notices": [
+      "Rust/unicode-ident-1.0.24/LICENSE-APACHE",
+      "Rust/unicode-ident-1.0.24/LICENSE-MIT",
+      "Rust/unicode-ident-1.0.24/LICENSE-UNICODE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unicode-segmentation",
+    "version": "1.12.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/unicode-segmentation-1.12.0/COPYRIGHT",
+      "Rust/unicode-segmentation-1.12.0/LICENSE-APACHE",
+      "Rust/unicode-segmentation-1.12.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unicode-width",
+    "version": "0.2.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/unicode-width-0.2.2/COPYRIGHT",
+      "Rust/unicode-width-0.2.2/LICENSE-APACHE",
+      "Rust/unicode-width-0.2.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unit-prefix",
+    "version": "0.5.2",
+    "license": "MIT",
+    "notices": [
+      "Rust/unit-prefix-0.5.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "untrusted",
+    "version": "0.9.0",
+    "license": "ISC",
+    "notices": [
+      "Rust/untrusted-0.9.0/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "unty",
+    "version": "0.0.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/unty-0.0.4/LICENSE-APACHE",
+      "Rust/unty-0.0.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ureq",
+    "version": "3.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ureq-3.2.0/LICENSE-APACHE",
+      "Rust/ureq-3.2.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "ureq-proto",
+    "version": "0.5.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/ureq-proto-0.5.3/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "url",
+    "version": "2.5.8",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/url-2.5.8/LICENSE-APACHE",
+      "Rust/url-2.5.8/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "urlpattern",
+    "version": "0.3.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/urlpattern-0.3.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "utf-8",
+    "version": "0.7.6",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/utf-8-0.7.6/LICENSE-APACHE",
+      "Rust/utf-8-0.7.6/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "utf8-width",
+    "version": "0.1.8",
+    "license": "MIT",
+    "notices": [
+      "Rust/utf8-width-0.1.8/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "utf8_iter",
+    "version": "1.0.4",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/utf8_iter-1.0.4/COPYRIGHT",
+      "Rust/utf8_iter-1.0.4/LICENSE-APACHE",
+      "Rust/utf8_iter-1.0.4/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "utf8parse",
+    "version": "0.2.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/utf8parse-0.2.2/LICENSE-APACHE",
+      "Rust/utf8parse-0.2.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "uuid",
+    "version": "1.21.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/uuid-1.21.0/LICENSE-APACHE",
+      "Rust/uuid-1.21.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "value-bag",
+    "version": "1.12.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/value-bag-1.12.0/LICENSE-APACHE",
+      "Rust/value-bag-1.12.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "vcpkg",
+    "version": "0.2.15",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/vcpkg-0.2.15/LICENSE-APACHE",
+      "Rust/vcpkg-0.2.15/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "version_check",
+    "version": "0.9.5",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/version_check-0.9.5/LICENSE-APACHE",
+      "Rust/version_check-0.9.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "virtue",
+    "version": "0.0.18",
+    "license": "MIT",
+    "notices": [
+      "Rust/virtue-0.0.18/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "visibility",
+    "version": "0.1.1",
+    "license": "Zlib OR MIT OR Apache-2.0",
+    "notices": [
+      "Rust/visibility-0.1.1/LICENSE",
+      "Rust/visibility-0.1.1/LICENSE-APACHE",
+      "Rust/visibility-0.1.1/LICENSE-MIT",
+      "Rust/visibility-0.1.1/LICENSE-ZLIB"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "vswhom",
+    "version": "0.1.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/vswhom-0.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "vswhom-sys",
+    "version": "0.1.3",
+    "license": "MIT",
+    "notices": [
+      "Rust/vswhom-sys-0.1.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "walkdir",
+    "version": "2.5.0",
+    "license": "Unlicense/MIT",
+    "notices": [
+      "Rust/walkdir-2.5.0/COPYING",
+      "Rust/walkdir-2.5.0/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "want",
+    "version": "0.3.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/want-0.3.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen",
+    "version": "0.2.110",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-0.2.110/LICENSE-APACHE",
+      "Rust/wasm-bindgen-0.2.110/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen-futures",
+    "version": "0.4.60",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-futures-0.4.60/LICENSE-APACHE",
+      "Rust/wasm-bindgen-futures-0.4.60/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen-macro",
+    "version": "0.2.110",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-macro-0.2.110/LICENSE-APACHE",
+      "Rust/wasm-bindgen-macro-0.2.110/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen-macro-support",
+    "version": "0.2.110",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-macro-support-0.2.110/LICENSE-APACHE",
+      "Rust/wasm-bindgen-macro-support-0.2.110/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen-shared",
+    "version": "0.2.110",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-shared-0.2.110/LICENSE-APACHE",
+      "Rust/wasm-bindgen-shared-0.2.110/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen-test",
+    "version": "0.3.60",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-test-0.3.60/LICENSE-APACHE",
+      "Rust/wasm-bindgen-test-0.3.60/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen-test-macro",
+    "version": "0.3.60",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-test-macro-0.3.60/LICENSE-APACHE",
+      "Rust/wasm-bindgen-test-macro-0.3.60/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wasm-bindgen-test-shared",
+    "version": "0.2.110",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/wasm-bindgen-test-shared-0.2.110/LICENSE-APACHE",
+      "Rust/wasm-bindgen-test-shared-0.2.110/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "web_atoms",
+    "version": "0.2.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/web_atoms-0.2.5/LICENSE-APACHE",
+      "Rust/web_atoms-0.2.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "webpki-root-certs",
+    "version": "1.0.6",
+    "license": "CDLA-Permissive-2.0",
+    "notices": [
+      "Rust/webpki-root-certs-1.0.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "webpki-roots",
+    "version": "1.0.8",
+    "license": "CDLA-Permissive-2.0",
+    "notices": [
+      "Rust/webpki-roots-1.0.8/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "webview2-com",
+    "version": "0.38.2",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "webview2-com-macros",
+    "version": "0.8.1",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "webview2-com-sys",
+    "version": "0.38.2",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "weezl",
+    "version": "0.1.12",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/weezl-0.1.12/LICENSE-APACHE",
+      "Rust/weezl-0.1.12/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "whatlang",
+    "version": "0.16.4",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "widestring",
+    "version": "1.2.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/widestring-1.2.1/LICENSE-APACHE",
+      "Rust/widestring-1.2.1/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "winapi",
+    "version": "0.3.9",
+    "license": "MIT/Apache-2.0",
+    "notices": [
+      "Rust/winapi-0.3.9/LICENSE-APACHE",
+      "Rust/winapi-0.3.9/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "winapi-util",
+    "version": "0.1.11",
+    "license": "Unlicense OR MIT",
+    "notices": [
+      "Rust/winapi-util-0.1.11/COPYING",
+      "Rust/winapi-util-0.1.11/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "window-vibrancy",
+    "version": "0.6.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/window-vibrancy-0.6.0/LICENSE-APACHE",
+      "Rust/window-vibrancy-0.6.0/LICENSE-MIT",
+      "Rust/window-vibrancy-0.6.0/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windowfunctions",
+    "version": "0.1.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/windowfunctions-0.1.1/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows",
+    "version": "0.58.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-0.58.0/license-apache-2.0",
+      "Rust/windows-0.58.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows",
+    "version": "0.61.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-0.61.3/license-apache-2.0",
+      "Rust/windows-0.61.3/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows",
+    "version": "0.62.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-0.62.2/license-apache-2.0",
+      "Rust/windows-0.62.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-collections",
+    "version": "0.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-collections-0.2.0/license-apache-2.0",
+      "Rust/windows-collections-0.2.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-collections",
+    "version": "0.3.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-collections-0.3.2/license-apache-2.0",
+      "Rust/windows-collections-0.3.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-core",
+    "version": "0.58.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-core-0.58.0/license-apache-2.0",
+      "Rust/windows-core-0.58.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-core",
+    "version": "0.61.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-core-0.61.2/license-apache-2.0",
+      "Rust/windows-core-0.61.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-core",
+    "version": "0.62.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-core-0.62.2/license-apache-2.0",
+      "Rust/windows-core-0.62.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-future",
+    "version": "0.2.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-future-0.2.1/license-apache-2.0",
+      "Rust/windows-future-0.2.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-future",
+    "version": "0.3.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-future-0.3.2/license-apache-2.0",
+      "Rust/windows-future-0.3.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-implement",
+    "version": "0.58.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-implement-0.58.0/license-apache-2.0",
+      "Rust/windows-implement-0.58.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-implement",
+    "version": "0.60.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-implement-0.60.2/license-apache-2.0",
+      "Rust/windows-implement-0.60.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-interface",
+    "version": "0.58.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-interface-0.58.0/license-apache-2.0",
+      "Rust/windows-interface-0.58.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-interface",
+    "version": "0.59.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-interface-0.59.3/license-apache-2.0",
+      "Rust/windows-interface-0.59.3/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-link",
+    "version": "0.1.3",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-link-0.1.3/license-apache-2.0",
+      "Rust/windows-link-0.1.3/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-link",
+    "version": "0.2.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-link-0.2.1/license-apache-2.0",
+      "Rust/windows-link-0.2.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-numerics",
+    "version": "0.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-numerics-0.2.0/license-apache-2.0",
+      "Rust/windows-numerics-0.2.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-numerics",
+    "version": "0.3.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-numerics-0.3.1/license-apache-2.0",
+      "Rust/windows-numerics-0.3.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-registry",
+    "version": "0.6.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-registry-0.6.1/license-apache-2.0",
+      "Rust/windows-registry-0.6.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-result",
+    "version": "0.2.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-result-0.2.0/license-apache-2.0",
+      "Rust/windows-result-0.2.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-result",
+    "version": "0.3.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-result-0.3.4/license-apache-2.0",
+      "Rust/windows-result-0.3.4/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-result",
+    "version": "0.4.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-result-0.4.1/license-apache-2.0",
+      "Rust/windows-result-0.4.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-strings",
+    "version": "0.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-strings-0.1.0/license-apache-2.0",
+      "Rust/windows-strings-0.1.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-strings",
+    "version": "0.4.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-strings-0.4.2/license-apache-2.0",
+      "Rust/windows-strings-0.4.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-strings",
+    "version": "0.5.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-strings-0.5.1/license-apache-2.0",
+      "Rust/windows-strings-0.5.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-sys",
+    "version": "0.59.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-sys-0.59.0/license-apache-2.0",
+      "Rust/windows-sys-0.59.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-sys",
+    "version": "0.60.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-sys-0.60.2/license-apache-2.0",
+      "Rust/windows-sys-0.60.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-sys",
+    "version": "0.61.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-sys-0.61.2/license-apache-2.0",
+      "Rust/windows-sys-0.61.2/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-targets",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-targets-0.52.6/license-apache-2.0",
+      "Rust/windows-targets-0.52.6/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-targets",
+    "version": "0.53.5",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-targets-0.53.5/license-apache-2.0",
+      "Rust/windows-targets-0.53.5/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-threading",
+    "version": "0.1.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-threading-0.1.0/license-apache-2.0",
+      "Rust/windows-threading-0.1.0/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-threading",
+    "version": "0.2.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-threading-0.2.1/license-apache-2.0",
+      "Rust/windows-threading-0.2.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows-version",
+    "version": "0.1.7",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows-version-0.1.7/license-apache-2.0",
+      "Rust/windows-version-0.1.7/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows_x86_64_msvc",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows_x86_64_msvc-0.52.6/license-apache-2.0",
+      "Rust/windows_x86_64_msvc-0.52.6/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "windows_x86_64_msvc",
+    "version": "0.53.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "Rust/windows_x86_64_msvc-0.53.1/license-apache-2.0",
+      "Rust/windows_x86_64_msvc-0.53.1/license-mit"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "winnow",
+    "version": "0.7.14",
+    "license": "MIT",
+    "notices": [
+      "Rust/winnow-0.7.14/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "winreg",
+    "version": "0.10.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/winreg-0.10.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "winreg",
+    "version": "0.55.0",
+    "license": "MIT",
+    "notices": [
+      "Rust/winreg-0.55.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "writeable",
+    "version": "0.6.2",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/writeable-0.6.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wry",
+    "version": "0.55.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/wry-0.55.1/LICENSE-APACHE",
+      "Rust/wry-0.55.1/LICENSE-MIT",
+      "Rust/wry-0.55.1/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "wyz",
+    "version": "0.5.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/wyz-0.5.1/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "yoke",
+    "version": "0.8.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/yoke-0.8.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "yoke-derive",
+    "version": "0.8.1",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/yoke-derive-0.8.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zerocopy",
+    "version": "0.8.39",
+    "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/zerocopy-0.8.39/LICENSE-APACHE",
+      "Rust/zerocopy-0.8.39/LICENSE-BSD",
+      "Rust/zerocopy-0.8.39/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zerocopy-derive",
+    "version": "0.8.39",
+    "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/zerocopy-derive-0.8.39/LICENSE-APACHE",
+      "Rust/zerocopy-derive-0.8.39/LICENSE-BSD",
+      "Rust/zerocopy-derive-0.8.39/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zerofrom",
+    "version": "0.1.6",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/zerofrom-0.1.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zerofrom-derive",
+    "version": "0.1.6",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/zerofrom-derive-0.1.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zeroize",
+    "version": "1.8.2",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "Rust/zeroize-1.8.2/LICENSE-APACHE",
+      "Rust/zeroize-1.8.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zerotrie",
+    "version": "0.2.3",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/zerotrie-0.2.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zerovec",
+    "version": "0.11.5",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/zerovec-0.11.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zerovec-derive",
+    "version": "0.11.2",
+    "license": "Unicode-3.0",
+    "notices": [
+      "Rust/zerovec-derive-0.11.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zip",
+    "version": "4.6.1",
+    "license": "MIT",
+    "notices": [
+      "Rust/zip-4.6.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zmij",
+    "version": "1.0.21",
+    "license": "MIT",
+    "notices": [
+      "Rust/zmij-1.0.21/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zune-core",
+    "version": "0.4.12",
+    "license": "MIT OR Apache-2.0 OR Zlib",
+    "notices": []
+  },
+  {
+    "ecosystem": "Rust",
+    "name": "zune-jpeg",
+    "version": "0.4.21",
+    "license": "MIT OR Apache-2.0 OR Zlib",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/code-frame",
+    "version": "7.27.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_code-frame-7.27.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/compat-data",
+    "version": "7.28.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_compat-data-7.28.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/core",
+    "version": "7.28.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_core-7.28.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "semver",
+    "version": "6.3.1",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/semver-6.3.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/generator",
+    "version": "7.28.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_generator-7.28.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-compilation-targets",
+    "version": "7.27.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-compilation-targets-7.27.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-globals",
+    "version": "7.28.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-globals-7.28.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-module-imports",
+    "version": "7.27.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-module-imports-7.27.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-module-transforms",
+    "version": "7.28.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-module-transforms-7.28.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-plugin-utils",
+    "version": "7.27.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-plugin-utils-7.27.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-string-parser",
+    "version": "7.27.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-string-parser-7.27.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-validator-identifier",
+    "version": "7.28.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-validator-identifier-7.28.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helper-validator-option",
+    "version": "7.27.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helper-validator-option-7.27.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/helpers",
+    "version": "7.28.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_helpers-7.28.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/parser",
+    "version": "7.28.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_parser-7.28.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/plugin-transform-react-jsx-self",
+    "version": "7.27.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_plugin-transform-react-jsx-self-7.27.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/plugin-transform-react-jsx-source",
+    "version": "7.27.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_plugin-transform-react-jsx-source-7.27.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/runtime",
+    "version": "7.28.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_runtime-7.28.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/template",
+    "version": "7.27.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_template-7.27.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/traverse",
+    "version": "7.28.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_traverse-7.28.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@babel/types",
+    "version": "7.28.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_babel_types-7.28.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/babel-plugin",
+    "version": "11.13.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_babel-plugin-11.13.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "convert-source-map",
+    "version": "1.9.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/convert-source-map-1.9.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/cache",
+    "version": "11.14.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_cache-11.14.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/hash",
+    "version": "0.9.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_hash-0.9.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/memoize",
+    "version": "0.9.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_memoize-0.9.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/react",
+    "version": "11.14.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_react-11.14.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/serialize",
+    "version": "1.3.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_serialize-1.3.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/sheet",
+    "version": "1.4.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_sheet-1.4.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/unitless",
+    "version": "0.10.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_unitless-0.10.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/use-insertion-effect-with-fallbacks",
+    "version": "1.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_use-insertion-effect-with-fallbacks-1.2.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/utils",
+    "version": "1.4.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_utils-1.4.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@emotion/weak-memoize",
+    "version": "0.4.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_emotion_weak-memoize-0.4.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@esbuild/win32-x64",
+    "version": "0.25.11",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint/config-array",
+    "version": "0.21.1",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_eslint_config-array-0.21.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint/config-helpers",
+    "version": "0.4.2",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_eslint_config-helpers-0.4.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint/core",
+    "version": "0.17.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_eslint_core-0.17.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint/eslintrc",
+    "version": "3.3.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_eslint_eslintrc-3.3.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "ignore",
+    "version": "5.3.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/ignore-5.3.2/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint/js",
+    "version": "9.39.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_eslint_js-9.39.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint/object-schema",
+    "version": "2.1.7",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_eslint_object-schema-2.1.7/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint/plugin-kit",
+    "version": "0.4.1",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_eslint_plugin-kit-0.4.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint-community/eslint-utils",
+    "version": "4.9.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_eslint-community_eslint-utils-4.9.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "eslint-visitor-keys",
+    "version": "3.4.3",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/eslint-visitor-keys-3.4.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@eslint-community/regexpp",
+    "version": "4.12.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_eslint-community_regexpp-4.12.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@floating-ui/core",
+    "version": "1.7.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_floating-ui_core-1.7.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@floating-ui/dom",
+    "version": "1.7.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_floating-ui_dom-1.7.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@floating-ui/utils",
+    "version": "0.2.10",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_floating-ui_utils-0.2.10/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@humanfs/core",
+    "version": "0.19.1",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_humanfs_core-0.19.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@humanfs/node",
+    "version": "0.16.7",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_humanfs_node-0.16.7/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@humanwhocodes/module-importer",
+    "version": "1.0.1",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_humanwhocodes_module-importer-1.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@humanwhocodes/retry",
+    "version": "0.4.3",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_humanwhocodes_retry-0.4.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@jridgewell/gen-mapping",
+    "version": "0.3.13",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_jridgewell_gen-mapping-0.3.13/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@jridgewell/remapping",
+    "version": "2.3.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_jridgewell_remapping-2.3.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_jridgewell_resolve-uri-3.1.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.5.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_jridgewell_sourcemap-codec-1.5.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_jridgewell_trace-mapping-0.3.31/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@playwright/test",
+    "version": "1.58.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/_playwright_test-1.58.0/LICENSE",
+      "JavaScript/_playwright_test-1.58.0/NOTICE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@rolldown/pluginutils",
+    "version": "1.0.0-beta.27",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_rolldown_pluginutils-1.0.0-beta.27/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@rollup/rollup-win32-x64-gnu",
+    "version": "4.52.5",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.52.5",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tailwindcss/node",
+    "version": "4.1.16",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_tailwindcss_node-4.1.16/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tailwindcss/oxide",
+    "version": "4.1.16",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_tailwindcss_oxide-4.1.16/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tailwindcss/oxide-win32-x64-msvc",
+    "version": "4.1.16",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_tailwindcss_oxide-win32-x64-msvc-4.1.16/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tailwindcss/vite",
+    "version": "4.1.16",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_tailwindcss_vite-4.1.16/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/api",
+    "version": "2.11.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "JavaScript/_tauri-apps_api-2.11.1/LICENSE_APACHE-2.0",
+      "JavaScript/_tauri-apps_api-2.11.1/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/cli",
+    "version": "2.11.4",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "JavaScript/_tauri-apps_cli-2.11.4/LICENSE_APACHE-2.0",
+      "JavaScript/_tauri-apps_cli-2.11.4/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/cli-win32-x64-msvc",
+    "version": "2.11.4",
+    "license": "Apache-2.0 OR MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-autostart",
+    "version": "2.5.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-autostart-2.5.1/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/api",
+    "version": "2.9.0",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "JavaScript/_tauri-apps_api-2.9.0/LICENSE_APACHE-2.0",
+      "JavaScript/_tauri-apps_api-2.9.0/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-clipboard-manager",
+    "version": "2.3.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-clipboard-manager-2.3.2/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-dialog",
+    "version": "2.6.0",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-dialog-2.6.0/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/api",
+    "version": "2.10.1",
+    "license": "Apache-2.0 OR MIT",
+    "notices": [
+      "JavaScript/_tauri-apps_api-2.10.1/LICENSE_APACHE-2.0",
+      "JavaScript/_tauri-apps_api-2.10.1/LICENSE_MIT"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-fs",
+    "version": "2.4.4",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-fs-2.4.4/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-global-shortcut",
+    "version": "2.3.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-global-shortcut-2.3.2/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-opener",
+    "version": "2.5.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-opener-2.5.2/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-os",
+    "version": "2.3.2",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-os-2.3.2/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-process",
+    "version": "2.3.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-process-2.3.1/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-sql",
+    "version": "2.3.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-sql-2.3.1/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-store",
+    "version": "2.4.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-store-2.4.1/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@tauri-apps/plugin-updater",
+    "version": "2.10.1",
+    "license": "MIT OR Apache-2.0",
+    "notices": [
+      "JavaScript/_tauri-apps_plugin-updater-2.10.1/LICENSE.spdx"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/babel__core",
+    "version": "7.20.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_babel__core-7.20.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/babel__generator",
+    "version": "7.27.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_babel__generator-7.27.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/babel__template",
+    "version": "7.4.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_babel__template-7.4.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/babel__traverse",
+    "version": "7.28.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_babel__traverse-7.28.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/debug",
+    "version": "4.1.13",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_debug-4.1.13/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/estree",
+    "version": "1.0.8",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_estree-1.0.8/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/estree-jsx",
+    "version": "1.0.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_estree-jsx-1.0.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/hast",
+    "version": "3.0.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_hast-3.0.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/json-schema",
+    "version": "7.0.15",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_json-schema-7.0.15/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/mdast",
+    "version": "4.0.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_mdast-4.0.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/ms",
+    "version": "2.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_ms-2.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/node",
+    "version": "24.9.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_node-24.9.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/parse-json",
+    "version": "4.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_parse-json-4.0.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/prop-types",
+    "version": "15.7.15",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_prop-types-15.7.15/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/react",
+    "version": "18.3.26",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_react-18.3.26/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/react-dom",
+    "version": "18.3.7",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_react-dom-18.3.7/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/react-select",
+    "version": "5.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_react-select-5.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/react-transition-group",
+    "version": "4.4.12",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_react-transition-group-4.4.12/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/unist",
+    "version": "3.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_unist-3.0.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/eslint-plugin",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_eslint-plugin-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/parser",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_parser-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/project-service",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_project-service-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/scope-manager",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_scope-manager-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/tsconfig-utils",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_tsconfig-utils-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/type-utils",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_type-utils-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/types",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_types-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/typescript-estree",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_typescript-estree-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "minimatch",
+    "version": "9.0.5",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/minimatch-9.0.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "brace-expansion",
+    "version": "2.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/brace-expansion-2.0.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/utils",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_utils-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@typescript-eslint/visitor-keys",
+    "version": "8.49.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_typescript-eslint_visitor-keys-8.49.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@ungap/structured-clone",
+    "version": "1.3.2",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/_ungap_structured-clone-1.3.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@vitejs/plugin-react",
+    "version": "4.7.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_vitejs_plugin-react-4.7.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "acorn",
+    "version": "8.15.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/acorn-8.15.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "acorn-jsx",
+    "version": "5.3.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/acorn-jsx-5.3.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "ajv",
+    "version": "6.12.6",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/ajv-6.12.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "ansi-styles",
+    "version": "4.3.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/ansi-styles-4.3.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "argparse",
+    "version": "2.0.1",
+    "license": "Python-2.0",
+    "notices": [
+      "JavaScript/argparse-2.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "babel-plugin-macros",
+    "version": "3.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/babel-plugin-macros-3.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "bail",
+    "version": "2.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/bail-2.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "balanced-match",
+    "version": "1.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/balanced-match-1.0.2/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "baseline-browser-mapping",
+    "version": "2.8.20",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/baseline-browser-mapping-2.8.20/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "brace-expansion",
+    "version": "1.1.12",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/brace-expansion-1.1.12/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "browserslist",
+    "version": "4.27.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/browserslist-4.27.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "callsites",
+    "version": "3.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/callsites-3.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "caniuse-lite",
+    "version": "1.0.30001751",
+    "license": "CC-BY-4.0",
+    "notices": [
+      "JavaScript/caniuse-lite-1.0.30001751/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "ccount",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/ccount-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "chalk",
+    "version": "4.1.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/chalk-4.1.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "character-entities",
+    "version": "2.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/character-entities-2.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "character-entities-html4",
+    "version": "2.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/character-entities-html4-2.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "character-entities-legacy",
+    "version": "3.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/character-entities-legacy-3.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "character-reference-invalid",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/character-reference-invalid-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "color-convert",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/color-convert-2.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "color-name",
+    "version": "1.1.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/color-name-1.1.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "comma-separated-tokens",
+    "version": "2.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/comma-separated-tokens-2.0.3/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "concat-map",
+    "version": "0.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/concat-map-0.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "convert-source-map",
+    "version": "2.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/convert-source-map-2.0.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "cosmiconfig",
+    "version": "7.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/cosmiconfig-7.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "cross-spawn",
+    "version": "7.0.6",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/cross-spawn-7.0.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "csstype",
+    "version": "3.1.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/csstype-3.1.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/debug-4.4.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "decode-named-character-reference",
+    "version": "1.3.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/decode-named-character-reference-1.3.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "deep-is",
+    "version": "0.1.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/deep-is-0.1.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "dequal",
+    "version": "2.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/dequal-2.0.3/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/detect-libc-2.1.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "devlop",
+    "version": "1.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/devlop-1.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "dom-helpers",
+    "version": "5.2.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/dom-helpers-5.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "electron-to-chromium",
+    "version": "1.5.240",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/electron-to-chromium-1.5.240/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "enhanced-resolve",
+    "version": "5.18.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/enhanced-resolve-5.18.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "error-ex",
+    "version": "1.3.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/error-ex-1.3.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "esbuild",
+    "version": "0.25.11",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/esbuild-0.25.11/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "escalade",
+    "version": "3.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/escalade-3.2.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "escape-string-regexp",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/escape-string-regexp-4.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "eslint",
+    "version": "9.39.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/eslint-9.39.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "eslint-plugin-i18next",
+    "version": "6.1.3",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/eslint-plugin-i18next-6.1.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "eslint-scope",
+    "version": "8.4.0",
+    "license": "BSD-2-Clause",
+    "notices": [
+      "JavaScript/eslint-scope-8.4.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "eslint-visitor-keys",
+    "version": "4.2.1",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/eslint-visitor-keys-4.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "espree",
+    "version": "10.4.0",
+    "license": "BSD-2-Clause",
+    "notices": [
+      "JavaScript/espree-10.4.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "esquery",
+    "version": "1.6.0",
+    "license": "BSD-3-Clause",
+    "notices": [
+      "JavaScript/esquery-1.6.0/license.txt"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "esrecurse",
+    "version": "4.3.0",
+    "license": "BSD-2-Clause",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "estraverse",
+    "version": "5.3.0",
+    "license": "BSD-2-Clause",
+    "notices": [
+      "JavaScript/estraverse-5.3.0/LICENSE.BSD"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "estree-util-is-identifier-name",
+    "version": "3.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/estree-util-is-identifier-name-3.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "esutils",
+    "version": "2.0.3",
+    "license": "BSD-2-Clause",
+    "notices": [
+      "JavaScript/esutils-2.0.3/LICENSE.BSD"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "extend",
+    "version": "3.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/extend-3.0.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "fast-deep-equal",
+    "version": "3.1.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/fast-deep-equal-3.1.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "fast-json-stable-stringify",
+    "version": "2.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/fast-json-stable-stringify-2.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "fast-levenshtein",
+    "version": "2.0.6",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/fast-levenshtein-2.0.6/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/fdir-6.5.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "file-entry-cache",
+    "version": "8.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/file-entry-cache-8.0.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "find-root",
+    "version": "1.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/find-root-1.1.0/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "find-up",
+    "version": "5.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/find-up-5.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "flat-cache",
+    "version": "4.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/flat-cache-4.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "flatted",
+    "version": "3.3.3",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/flatted-3.3.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "function-bind",
+    "version": "1.1.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/function-bind-1.1.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "gensync",
+    "version": "1.0.0-beta.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/gensync-1.0.0-beta.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "glob-parent",
+    "version": "6.0.2",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/glob-parent-6.0.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "globals",
+    "version": "14.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/globals-14.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "graceful-fs",
+    "version": "4.2.11",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/graceful-fs-4.2.11/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "has-flag",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/has-flag-4.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "hasown",
+    "version": "2.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/hasown-2.0.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "hast-util-to-jsx-runtime",
+    "version": "2.3.6",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/hast-util-to-jsx-runtime-2.3.6/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "hast-util-whitespace",
+    "version": "3.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/hast-util-whitespace-3.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "hoist-non-react-statics",
+    "version": "3.3.2",
+    "license": "BSD-3-Clause",
+    "notices": [
+      "JavaScript/hoist-non-react-statics-3.3.2/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "html-parse-stringify",
+    "version": "3.0.1",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "html-url-attributes",
+    "version": "3.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/html-url-attributes-3.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "i18next",
+    "version": "25.7.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/i18next-25.7.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "ignore",
+    "version": "7.0.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/ignore-7.0.5/LICENSE-MIT"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "immer",
+    "version": "11.1.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/immer-11.1.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "import-fresh",
+    "version": "3.3.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/import-fresh-3.3.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "imurmurhash",
+    "version": "0.1.4",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "inline-style-parser",
+    "version": "0.2.7",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/inline-style-parser-0.2.7/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-alphabetical",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-alphabetical-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-alphanumerical",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-alphanumerical-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-arrayish",
+    "version": "0.2.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-arrayish-0.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-core-module",
+    "version": "2.16.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-core-module-2.16.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-decimal",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-decimal-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-extglob",
+    "version": "2.1.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-extglob-2.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-glob",
+    "version": "4.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-glob-4.0.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-hexadecimal",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-hexadecimal-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "is-plain-obj",
+    "version": "4.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/is-plain-obj-4.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "isexe",
+    "version": "2.0.0",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/isexe-2.0.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "jiti",
+    "version": "2.6.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/jiti-2.6.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "js-tokens",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/js-tokens-4.0.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "js-yaml",
+    "version": "4.3.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/js-yaml-4.3.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "jsesc",
+    "version": "3.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/jsesc-3.1.0/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "json-buffer",
+    "version": "3.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/json-buffer-3.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "json-parse-even-better-errors",
+    "version": "2.3.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/json-parse-even-better-errors-2.3.1/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "json-schema-traverse",
+    "version": "0.4.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/json-schema-traverse-0.4.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "json-stable-stringify-without-jsonify",
+    "version": "1.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/json-stable-stringify-without-jsonify-1.0.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "json5",
+    "version": "2.2.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/json5-2.2.3/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "keyv",
+    "version": "4.5.4",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "levn",
+    "version": "0.4.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/levn-0.4.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "lightningcss",
+    "version": "1.30.2",
+    "license": "MPL-2.0",
+    "notices": [
+      "JavaScript/lightningcss-1.30.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.30.2",
+    "license": "MPL-2.0",
+    "notices": [
+      "JavaScript/lightningcss-win32-x64-msvc-1.30.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "lines-and-columns",
+    "version": "1.2.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/lines-and-columns-1.2.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "locate-path",
+    "version": "6.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/locate-path-6.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "lodash",
+    "version": "4.17.21",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/lodash-4.17.21/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "lodash.merge",
+    "version": "4.6.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/lodash.merge-4.6.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "longest-streak",
+    "version": "3.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/longest-streak-3.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "loose-envify",
+    "version": "1.4.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/loose-envify-1.4.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "lru-cache",
+    "version": "5.1.1",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/lru-cache-5.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "lucide-react",
+    "version": "0.542.0",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/lucide-react-0.542.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "magic-string",
+    "version": "0.30.21",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/magic-string-0.30.21/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-from-markdown",
+    "version": "2.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-from-markdown-2.0.3/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-mdx-expression",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-mdx-expression-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-mdx-jsx",
+    "version": "3.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-mdx-jsx-3.2.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-mdxjs-esm",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-mdxjs-esm-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-phrasing",
+    "version": "4.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-phrasing-4.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-to-hast",
+    "version": "13.2.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-to-hast-13.2.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-to-markdown",
+    "version": "2.1.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-to-markdown-2.1.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "mdast-util-to-string",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/mdast-util-to-string-4.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "memoize-one",
+    "version": "6.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/memoize-one-6.0.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark",
+    "version": "4.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-4.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-core-commonmark",
+    "version": "2.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-core-commonmark-2.0.3/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-factory-destination",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-factory-destination-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-factory-label",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-factory-label-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-factory-space",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-factory-space-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-factory-title",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-factory-title-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-factory-whitespace",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-factory-whitespace-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-character",
+    "version": "2.1.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-character-2.1.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-chunked",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-chunked-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-classify-character",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-classify-character-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-combine-extensions",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-combine-extensions-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-decode-numeric-character-reference",
+    "version": "2.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-decode-numeric-character-reference-2.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-decode-string",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-decode-string-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-encode",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-encode-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-html-tag-name",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-html-tag-name-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-normalize-identifier",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-normalize-identifier-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-resolve-all",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-resolve-all-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-sanitize-uri",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-sanitize-uri-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-subtokenize",
+    "version": "2.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-subtokenize-2.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-symbol",
+    "version": "2.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-symbol-2.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "micromark-util-types",
+    "version": "2.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/micromark-util-types-2.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "minimatch",
+    "version": "3.1.2",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/minimatch-3.1.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/ms-2.1.3/license.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "nanoid",
+    "version": "3.3.11",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/nanoid-3.3.11/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "natural-compare",
+    "version": "1.4.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "node-releases",
+    "version": "2.0.26",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/node-releases-2.0.26/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "object-assign",
+    "version": "4.1.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/object-assign-4.1.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "optionator",
+    "version": "0.9.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/optionator-0.9.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "p-limit",
+    "version": "3.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/p-limit-3.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "p-locate",
+    "version": "5.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/p-locate-5.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "parent-module",
+    "version": "1.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/parent-module-1.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "parse-entities",
+    "version": "4.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/parse-entities-4.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "@types/unist",
+    "version": "2.0.11",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/_types_unist-2.0.11/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "parse-json",
+    "version": "5.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/parse-json-5.2.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "path-exists",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/path-exists-4.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "path-key",
+    "version": "3.1.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/path-key-3.1.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "path-parse",
+    "version": "1.0.7",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/path-parse-1.0.7/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "path-type",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/path-type-4.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/picocolors-1.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "picomatch",
+    "version": "4.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/picomatch-4.0.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "playwright",
+    "version": "1.58.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/playwright-1.58.0/LICENSE",
+      "JavaScript/playwright-1.58.0/NOTICE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "playwright-core",
+    "version": "1.58.0",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/playwright-core-1.58.0/LICENSE",
+      "JavaScript/playwright-core-1.58.0/NOTICE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "postcss",
+    "version": "8.5.6",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/postcss-8.5.6/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "prelude-ls",
+    "version": "1.2.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/prelude-ls-1.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "prettier",
+    "version": "3.6.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/prettier-3.6.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "prop-types",
+    "version": "15.8.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/prop-types-15.8.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "property-information",
+    "version": "7.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/property-information-7.2.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "punycode",
+    "version": "2.3.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/punycode-2.3.1/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react",
+    "version": "18.3.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/react-18.3.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react-dom",
+    "version": "18.3.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/react-dom-18.3.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react-i18next",
+    "version": "16.4.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/react-i18next-16.4.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react-is",
+    "version": "16.13.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/react-is-16.13.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react-markdown",
+    "version": "10.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/react-markdown-10.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react-refresh",
+    "version": "0.17.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/react-refresh-0.17.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react-select",
+    "version": "5.10.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/react-select-5.10.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "react-transition-group",
+    "version": "4.4.5",
+    "license": "BSD-3-Clause",
+    "notices": [
+      "JavaScript/react-transition-group-4.4.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "remark-parse",
+    "version": "11.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/remark-parse-11.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "remark-rehype",
+    "version": "11.1.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/remark-rehype-11.1.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "requireindex",
+    "version": "1.1.0",
+    "license": "MIT",
+    "notices": []
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "resolve",
+    "version": "1.22.11",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/resolve-1.22.11/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "resolve-from",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/resolve-from-4.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "rollup",
+    "version": "4.52.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/rollup-4.52.5/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "scheduler",
+    "version": "0.23.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/scheduler-0.23.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "semver",
+    "version": "7.7.3",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/semver-7.7.3/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "shebang-command",
+    "version": "2.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/shebang-command-2.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "shebang-regex",
+    "version": "3.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/shebang-regex-3.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "sonner",
+    "version": "2.0.7",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/sonner-2.0.7/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "source-map",
+    "version": "0.5.7",
+    "license": "BSD-3-Clause",
+    "notices": [
+      "JavaScript/source-map-0.5.7/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "source-map-js",
+    "version": "1.2.1",
+    "license": "BSD-3-Clause",
+    "notices": [
+      "JavaScript/source-map-js-1.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "space-separated-tokens",
+    "version": "2.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/space-separated-tokens-2.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "stringify-entities",
+    "version": "4.0.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/stringify-entities-4.0.4/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "strip-json-comments",
+    "version": "3.1.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/strip-json-comments-3.1.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "style-to-js",
+    "version": "1.1.21",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/style-to-js-1.1.21/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "style-to-object",
+    "version": "1.0.14",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/style-to-object-1.0.14/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "stylis",
+    "version": "4.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/stylis-4.2.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "supports-color",
+    "version": "7.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/supports-color-7.2.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "supports-preserve-symlinks-flag",
+    "version": "1.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/supports-preserve-symlinks-flag-1.0.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "tailwindcss",
+    "version": "4.1.16",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/tailwindcss-4.1.16/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "tapable",
+    "version": "2.3.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/tapable-2.3.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "tauri-plugin-macos-permissions-api",
+    "version": "2.3.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/tauri-plugin-macos-permissions-api-2.3.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "tinyglobby",
+    "version": "0.2.15",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/tinyglobby-0.2.15/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "trim-lines",
+    "version": "3.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/trim-lines-3.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "trough",
+    "version": "2.2.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/trough-2.2.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "ts-api-utils",
+    "version": "2.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/ts-api-utils-2.1.0/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "type-check",
+    "version": "0.4.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/type-check-0.4.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "typescript",
+    "version": "5.6.3",
+    "license": "Apache-2.0",
+    "notices": [
+      "JavaScript/typescript-5.6.3/LICENSE.txt"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "undici-types",
+    "version": "7.16.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/undici-types-7.16.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "unified",
+    "version": "11.0.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/unified-11.0.5/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "unist-util-is",
+    "version": "6.0.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/unist-util-is-6.0.1/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "unist-util-position",
+    "version": "5.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/unist-util-position-5.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "unist-util-stringify-position",
+    "version": "4.0.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/unist-util-stringify-position-4.0.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "unist-util-visit",
+    "version": "5.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/unist-util-visit-5.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "unist-util-visit-parents",
+    "version": "6.0.2",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/unist-util-visit-parents-6.0.2/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "update-browserslist-db",
+    "version": "1.1.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/update-browserslist-db-1.1.4/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "uri-js",
+    "version": "4.4.1",
+    "license": "BSD-2-Clause",
+    "notices": [
+      "JavaScript/uri-js-4.4.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "use-isomorphic-layout-effect",
+    "version": "1.2.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/use-isomorphic-layout-effect-1.2.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "use-sync-external-store",
+    "version": "1.6.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/use-sync-external-store-1.6.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "vfile",
+    "version": "6.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/vfile-6.0.3/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "vfile-message",
+    "version": "4.0.3",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/vfile-message-4.0.3/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "vite",
+    "version": "6.4.1",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/vite-6.4.1/LICENSE.md"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "void-elements",
+    "version": "3.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/void-elements-3.1.0/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "which",
+    "version": "2.0.2",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/which-2.0.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "word-wrap",
+    "version": "1.2.5",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/word-wrap-1.2.5/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "yallist",
+    "version": "3.1.1",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/yallist-3.1.1/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "yaml",
+    "version": "1.10.2",
+    "license": "ISC",
+    "notices": [
+      "JavaScript/yaml-1.10.2/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "yocto-queue",
+    "version": "0.1.0",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/yocto-queue-0.1.0/license"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "zod",
+    "version": "3.25.76",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/zod-3.25.76/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "zustand",
+    "version": "5.0.8",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/zustand-5.0.8/LICENSE"
+    ]
+  },
+  {
+    "ecosystem": "JavaScript",
+    "name": "zwitch",
+    "version": "2.0.4",
+    "license": "MIT",
+    "notices": [
+      "JavaScript/zwitch-2.0.4/license"
+    ]
+  }
+]

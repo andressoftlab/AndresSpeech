@@ -1,0 +1,114 @@
+﻿ANDRESSPEECH
+AVISO DE SOFTWARE LIBRE Y CONDICIONES DE ESTA ENTREGA GRATUITA
+Versión del aviso: 14 de noviembre de 2026
+
+Lea este documento antes de continuar con la instalación. Si no está de acuerdo,
+cancele el instalador.
+
+1. ORIGEN Y RECONOCIMIENTO DE AUTORÍA
+
+AndresSpeech es una personalización de Handy, una aplicación de reconocimiento
+de voz de código abierto. Handy: Copyright (c) 2025 CJ Pais, licencia MIT.
+La marca AndresSpeech y las adaptaciones realizadas para esta entrega se
+presentan por AndresSoft Lab. No se atribuye la autoría exclusiva del código
+original, del motor de reconocimiento ni de los componentes de terceros.
+
+2. ENTREGA SIN COSTO
+
+Esta versión se entrega gratuitamente: no tiene costo de adquisición ni de uso,
+no requiere una suscripción a AndresSpeech y no activa cobros automáticos.
+La instalación y la aceptación de este aviso no constituyen una compra.
+Servicios adicionales, como soporte especializado, personalizaciones o servicios
+de terceros, no están incluidos y requerirían un acuerdo separado. Las funciones
+opcionales que conecten con proveedores externos pueden estar sujetas a sus
+propias condiciones, cuentas y tarifas.
+
+3. LICENCIAS Y DERECHOS
+
+El código original de Handy se ofrece bajo la licencia MIT, cuyo texto íntegro
+se conserva al final de este documento. Esta licencia permite, entre otras
+cosas, utilizar, copiar, modificar y distribuir el software, incluso para fines
+comerciales, conservando sus avisos de copyright y licencia.
+Los motores, modelos, bibliotecas y runtimes de terceros mantienen sus propias
+licencias. Consulte los avisos incluidos con la entrega y los términos de cada
+componente; no todos los componentes, incluido Microsoft WebView2, tienen
+necesariamente la licencia MIT.
+Este aviso no sustituye esas licencias ni reduce los derechos que conceden.
+La gratuidad de esta entrega es una decisión de distribución de AndresSpeech;
+no significa que la licencia MIT prohíba vender software o servicios.
+
+4. FUNCIONAMIENTO Y DATOS
+
+El reconocimiento de voz con un modelo local instalado puede funcionar sin
+internet. Algunas funciones opcionales, como descargar modelos, abrir enlaces
+o usar proveedores de posprocesamiento, pueden acceder a internet y transmitir
+la información necesaria para la función activada.
+Según los ajustes y las acciones del usuario, pueden guardarse en el equipo
+transcripciones, grabaciones, muestras del perfil de voz, configuración y
+registros. Revise la configuración y las reglas de su organización antes de
+dictar información confidencial, personal o de terceros.
+La activación por frase es opcional y viene apagada. Si la habilita, el micrófono
+permanece en uso mientras la aplicación está abierta. La detección de la frase
+se realiza localmente; el audio de espera no se conserva en el historial.
+No identifica al hablante y puede activarse por error. Las voces del entorno
+pueden mantener un dictado abierto. Puede deshabilitarla en General.
+Esta entrega incluye software de Microsoft que puede recopilar información
+sobre el uso del software y enviarla a Microsoft conforme a sus términos.
+Política de privacidad: https://privacy.microsoft.com/privacystatement
+Aceptar este aviso no activa el micrófono, no autoriza por sí solo el envío de
+audios a proveedores externos ni equivale al consentimiento de otras personas.
+
+5. PRECISIÓN Y AUSENCIA DE GARANTÍA
+
+El reconocimiento automático puede cometer errores, especialmente en nombres,
+cifras y términos especializados. El usuario debe revisar los resultados antes
+de utilizarlos. El software se entrega "tal cual", sin promesa de precisión
+absoluta ni de adecuación a una necesidad concreta, conforme a las licencias
+aplicables y sin excluir los derechos que no puedan limitarse por ley.
+Esta entrega gratuita no incluye un compromiso de soporte, mantenimiento,
+actualizaciones o nivel de servicio, salvo acuerdo separado.
+
+6. USO EN ORGANIZACIONES
+
+La aceptación de quien instala no sustituye la autorización del área de TI ni
+las políticas internas de seguridad, privacidad y uso de software.
+No se afirma aprobación, certificación, patrocinio o asociación con Falabella
+ni con otra organización destinataria.
+
+7. ACEPTACIÓN
+
+Al marcar la casilla de aceptación y continuar, declara haber leído este aviso,
+conocer el origen de código abierto de AndresSpeech y aceptar las condiciones
+de esta entrega y las licencias aplicables, en lo que corresponda.
+Si no acepta, puede cancelar sin instalar el programa.
+
+La instalación desatendida debe ser realizada por un administrador autorizado
+que haya revisado este aviso y las licencias. El parámetro explícito de
+aceptación del instalador documenta esa decisión técnica; no prueba que cada
+usuario final haya leído o aceptado individualmente este documento.
+
+-------------------------------------------------------------------------------
+LICENCIA ORIGINAL DE HANDY (TEXTO ÍNTEGRO, SIN MODIFICACIONES)
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2025 CJ Pais
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

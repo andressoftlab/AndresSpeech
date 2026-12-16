@@ -1,0 +1,66 @@
+{
+  "version": "1.0.1",
+  "scope": "desktop",
+  "changes": [
+    "Mi voz: purpose, workflow and retained-audio control",
+    "Opt-in local phrase activation and three-second silence stop"
+  ],
+  "voiceActivation": {
+    "defaultEnabled": false,
+    "defaultPhrase": "Oye Andrés",
+    "silenceSeconds": 3,
+    "maximumDictationSeconds": 120,
+    "waitingAudioPersisted": false,
+    "manualDictationAutoStop": false,
+    "liveMicrophoneActivationValidated": false,
+    "syntheticSpanishPhraseRecognition": {
+      "audio_secs": 1.58,
+      "best_ms": 3016,
+      "bound_backend": "CPU",
+      "load_ms": 270,
+      "model": "ggml-small-q5_1",
+      "requested_device": "settings",
+      "rtf": 0.5238726790450928,
+      "text": "Oye Andrés.",
+      "transcribe_ms": [
+        3016
+      ]
+    },
+    "packagedSyntheticRecognition": {
+      "audio_secs": 1.58,
+      "best_ms": 3308,
+      "bound_backend": "CPU",
+      "load_ms": 285,
+      "model": "ggml-small-q5_1",
+      "requested_device": "settings",
+      "rtf": 0.4776299879081016,
+      "text": "Oye Andrés.",
+      "transcribe_ms": [
+        3308
+      ]
+    }
+  },
+  "checks": {
+    "frontendBuildPassed": true,
+    "frontendLintPassed": true,
+    "voiceActivationBrowserTestsPassed": 3,
+    "voiceStudioGuideBrowserTestPassed": true,
+    "existingBrowserTestsPassed": 11,
+    "voiceAndStaleEventUnitTestsPassed": 4,
+    "existingCoordinatorUnitTestsPassed": 36,
+    "clippyCompleted": true,
+    "clippyHasExistingWarnings": true,
+    "packagedRecognitionPassed": true
+  },
+  "installedVersionUnchanged": "1.0.0",
+  "createdUtc": "2026-11-15T03:29:08.0920546Z",
+  "installer": {
+    "file": "AndresSpeech-1.0.1-Setup-x64.exe",
+    "bytes": 1773801926,
+    "sha256": "96d6d564be4a08275e481200b971800b9f4c64fd994f4458c0a3ef07b27c545d",
+    "engine": "Inno Setup 7.1.1 x64",
+    "signed": false,
+    "compiled": true,
+    "installedInThisTurn": false
+  }
+}

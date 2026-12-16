@@ -1,0 +1,12 @@
+{
+  "File": "AndresSpeech-1.0.1-Setup-x64.exe",
+  "Bytes": 1773801926,
+  "SHA256": "96d6d564be4a08275e481200b971800b9f4c64fd994f4458c0a3ef07b27c545d",
+  "IntegrityMatches": true,
+  "SignatureStatus": "NotSigned",
+  "Note": "Integridad coincidente. No acredita ausencia de malware ni autorizacion de TI. No se ha instalado nada.",
+  "CheckedUtc": "2026-12-16T14:01:39.9662094Z",
+  "CorporateInstallationTested": false,
+  "MalwareScanPerformed": false,
+  "SourceToBinaryReproducibilityVerified": false
+}

@@ -1,0 +1,3 @@
+Inventario de dependencias resueltas y avisos disponibles, incluidos componentes de compilación y de otras plataformas. No todos se distribuyen como binarios.
+WebView2 conserva sus propios avisos en ../WebView2; Microsoft conserva la titularidad de ese runtime. Las DLL de Visual C++ se redistribuyen con la aplicación.
+Este inventario no sustituye una revisión de licencias para una contratación corporativa.

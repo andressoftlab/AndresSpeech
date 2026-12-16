@@ -1,0 +1,58 @@
+{
+  "product": "AndresSpeech",
+  "version": "1.0.1",
+  "channel": "desktop-installer-pilot",
+  "platform": "windows-x86_64",
+  "builtUtc": "2026-11-15T03:37:30.2767448Z",
+  "identifier": "com.andressoft.andresspeech",
+  "signed": false,
+  "buildFeature": "portable-distribution",
+  "automaticUpdates": false,
+  "dataDirectory": "Data",
+  "initialLanguage": "es",
+  "initialCompute": "cpu",
+  "model": {
+    "source": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin",
+    "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+    "file": "Data/models/ggml-small-q5_1.bin"
+  },
+  "webview2": {
+    "archiveSha256": "0ac7317a08c3f3beebbb9b6d90f5b77352569f0a33a54a15ef6aaabc82899b7c",
+    "source": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/edb19202-9173-4dd1-ab87-c45c2d80aaec/Microsoft.WebView2.FixedVersionRuntime.157.0.4341.46.x64.cab",
+    "version": "157.0.4341.46",
+    "maintenance": "Replace through a reviewed new package; no automatic fixed-runtime updates."
+  },
+  "privacy": "Local dictation; external post-processing off; history audio retention never; text history enabled; explicitly saved voice-profile samples retained.",
+  "network": "No network required for local dictation. Optional model downloads, external links and configured post-processing can use the network. Not network-sandboxed.",
+  "attribution": "Customized from Handy, Copyright (c) 2025 CJ Pais (MIT). See Licencias.",
+  "localWriter": {
+    "modelSha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "runtime": "llama.cpp b12387",
+    "languageProfiles": [
+      "es",
+      "en",
+      "auto"
+    ],
+    "included": true,
+    "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+    "loopbackOnly": true
+  },
+  "installer": {
+    "file": "AndresSpeech-1.0.1-Setup-x64.exe",
+    "bytes": 1773801926,
+    "sha256": "96d6d564be4a08275e481200b971800b9f4c64fd994f4458c0a3ef07b27c545d",
+    "engine": "Inno Setup 7.1.1 x64",
+    "signed": false,
+    "compiled": true,
+    "installedInThisTurn": false
+  },
+  "voiceActivation": {
+    "experimental": true,
+    "enabledByDefault": false,
+    "waitingAudio": "bounded memory only",
+    "silenceSeconds": 3,
+    "maximumDictationSeconds": 120,
+    "recognizer": "bundled Whisper with Earshot VAD",
+    "liveRoomValidationPending": true
+  }
+}
